@@ -3,7 +3,7 @@ export const CV_LOCALES = {
     modalTitle: "Dijital CV",
     printLabel: "PDF Olarak Yazdır / İndir",
     closeLabel: "Kapat",
-    title: "Yazılım Mühendisliği Öğrencisi | Backend Geliştirme",
+    title: "Yazılım Mühendisliği Öğrencisi",
     emailMissing: "E-posta eklenmedi",
     linkedinLabel: "LinkedIn Profili",
     githubLabel: "GitHub Profili",
@@ -26,7 +26,7 @@ export const CV_LOCALES = {
       { name: "İngilizce", level: "İleri", percent: 85 },
     ],
     aboutText:
-      "Yakın Doğu Üniversitesi'nde %100 İngilizce Yazılım Mühendisliği eğitimine 2023 yılında başladım; 1 yıllık İngilizce hazırlık programını tamamladım ve şu anda 3. sınıftayım. Backend geliştirme alanında uzmanlaşmayı hedefliyorum; Python ile veritabanı, API tasarımı ve kimlik doğrulama konularında kendimi geliştiriyorum. Masaüstü otel yönetim sistemi ve tarayıcıda çalışan Python öğrenme platformu gibi uçtan uca projeler geliştirdim. Öğrenmeye açık, takım çalışmasına yatkın ve problem çözme odaklı bir geliştirici olmayı hedefliyorum.",
+      "Yakın Doğu Üniversitesi'nde %100 İngilizce Yazılım Mühendisliği eğitimine 2023 yılında başladım; 1 yıllık İngilizce hazırlık programını tamamladım ve şu anda 3. sınıftayım. Okulda ve kendi çalışmalarımda web, masaüstü ve Python projeleri üzerinde çalışarak deneyim kazanıyorum. Öğrenmeye açık, takım çalışmasına yatkın ve problem çözmeyi seven bir öğrenciyim.",
     education: {
       university: "Yakın Doğu Üniversitesi (Near East University)",
       degree: "Yazılım Mühendisliği (İngilizce)",
@@ -35,13 +35,13 @@ export const CV_LOCALES = {
         "1 yıl İngilizce hazırlık programı tamamlandı. Şu anda 3. sınıf öğrencisi.",
     },
     goalText:
-      "Backend geliştirme alanında uzmanlaşmayı hedefliyorum. Python, veritabanları, API tasarımı ve kimlik doğrulama konularında temelimi güçlendiriyorum ve backend alanında yaz stajı fırsatlarına açığım.",
+      "Programlama temellerimi, veritabanı bilgimi ve yazılım geliştirme süreçlerini geliştirmeye devam ediyorum. Gerçek projelerde deneyim kazanabileceğim staj fırsatlarına açığım.",
   },
   en: {
     modalTitle: "Digital CV",
     printLabel: "Print / Save as PDF",
     closeLabel: "Close",
-    title: "Software Engineering Student | Backend Development",
+    title: "Software Engineering Student",
     emailMissing: "Email not provided",
     linkedinLabel: "LinkedIn Profile",
     githubLabel: "GitHub Profile",
@@ -64,7 +64,7 @@ export const CV_LOCALES = {
       { name: "English", level: "Advanced", percent: 85 },
     ],
     aboutText:
-      "I began my 100% English Software Engineering program at Near East University in 2023, completed a one-year English preparatory program, and I am currently in my third year. I aim to specialize in backend development and am strengthening my skills in Python, databases, API design, and authentication. I have built end-to-end projects such as a desktop hotel management system and an in-browser Python learning platform. I aim to grow as an eager learner, team player, and problem-solving developer.",
+      "I began my 100% English Software Engineering program at Near East University in 2023, completed a one-year English preparatory program, and I am currently in my third year. I gain experience by working on web, desktop, and Python projects both at school and on my own. I am an eager learner who enjoys teamwork and problem solving.",
     education: {
       university: "Near East University",
       degree: "Software Engineering (English)",
@@ -73,7 +73,7 @@ export const CV_LOCALES = {
         "One-year English preparatory program completed. Currently a third-year student.",
     },
     goalText:
-      "I aim to specialize in backend development. I am strengthening my foundations in Python, databases, API design, and authentication, and I am open to backend summer internship opportunities.",
+      "I continue to strengthen my programming fundamentals, database knowledge, and understanding of the software development process. I am open to internship opportunities where I can gain experience on real projects.",
   },
 };
 

@@ -3,14 +3,15 @@
 
 export const SITE_PROFILE = {
   name: "Furkan Enes Kum",
-  title: "Yazılım Mühendisliği Öğrencisi @ Yakın Doğu Üniversitesi | Backend Geliştirme",
+  title: "Yazılım Mühendisliği Öğrencisi @ Yakın Doğu Üniversitesi",
+  badge: "3. sınıf öğrencisi · Staj fırsatlarına açık",
   slogan:
-    "Python ile backend geliştirme, veritabanları ve API tasarımı üzerine çalışıyorum. Projelerimi baştan sona kendim geliştirip yayına alıyorum.",
+    "Yazılım geliştirmeyi öğrenmeye ve projeler üzerinde çalışarak kendimi geliştirmeye devam ediyorum.",
   about: [
-    "Yakın Doğu Üniversitesi'nde İngilizce Yazılım Mühendisliği 3. sınıf öğrencisiyim. Backend geliştirme alanında uzmanlaşmayı hedefliyorum.",
-    "Projelerimi baştan sona kendim geliştirip yayına alıyorum. Bu süreçte masaüstü uygulama, web arayüzü ve Python tabanlı projeler üzerinde çalıştım.",
-    "Şu anda Python, veritabanları, API tasarımı ve kimlik doğrulama konularında temelimi güçlendiriyorum. Kendime koyduğum kural basit: Anlatamadığım kodu öğrenmiş saymam.",
-    "Backend alanında yaz stajı fırsatlarına açığım.",
+    "Yakın Doğu Üniversitesi'nde İngilizce Yazılım Mühendisliği 3. sınıf öğrencisiyim.",
+    "Okulda ve kendi çalışmalarımda web, masaüstü ve Python projeleri üzerinde çalışarak farklı alanlarda deneyim kazanmaya çalışıyorum.",
+    "Şu anda programlama temellerimi, veritabanlarını ve yazılım geliştirme süreçlerini daha iyi öğrenmeye odaklanıyorum. Kendime koyduğum kural basit: Anlatamadığım kodu öğrenmiş saymam.",
+    "Staj ve yeni öğrenme fırsatlarına açığım.",
   ],
   location: "Lefkoşa, Kıbrıs",
   education: "Yakın Doğu Üniversitesi — Yazılım Mühendisliği (İngilizce) · Lisans, 2023–2028 · 3. sınıf",
@@ -22,10 +23,19 @@ export const SITE_PROFILE = {
   linkedin: "https://www.linkedin.com/in/furkan-enes-kum-b58459260/",
 };
 
+export const SITE_EDUCATION = [
+  {
+    school: "Yakın Doğu Üniversitesi (Near East University)",
+    degree: "Lisans · Yazılım Mühendisliği (İngilizce)",
+    period: "Eylül 2023 – Haziran 2028",
+    detail: "1 yıllık İngilizce hazırlık programını tamamladım. Şu anda 3. sınıf öğrencisiyim.",
+  },
+];
+
 export const SITE_SKILLS = [
-  { category: "Backend", icon: "backend", items: ["Python", "FastAPI", "SQLite"] },
-  { category: "Frontend & Masaüstü", icon: "frontend", items: ["JavaScript", "React.js", "Electron.js"] },
-  { category: "Araçlar", icon: "tools", items: ["Git", "GitHub Actions", "Firebase"] },
+  { category: "Programlama Dilleri", icon: "code", items: ["Python", "JavaScript", "HTML & CSS"] },
+  { category: "Framework ve Kütüphaneler", icon: "layers", items: ["React.js", "FastAPI", "Electron.js"] },
+  { category: "Veritabanı ve Araçlar", icon: "tools", items: ["SQLite", "Firebase", "Git & GitHub"] },
 ];
 
 export const SITE_PROJECTS = [
@@ -33,7 +43,7 @@ export const SITE_PROJECTS = [
     id: "hotel-management-system",
     title: "ATA LİFE Guest House – Otel Yönetim Sistemi",
     description:
-      "Butik bir otel için geliştirdiğim masaüstü otel yönetim sistemi. Rezervasyon, oda takibi, ödeme ve raporlama gibi günlük işleri tek bir uygulamada topluyor. Kullanıcı rolleri ve veri doğrulama kurallarıyla güvenli ve kolay kullanılabilir bir yapı kurmayı hedefledim.",
+      "Bir pansiyon için hazırladığım masaüstü otel yönetim uygulaması. Rezervasyon, oda takibi, ödeme ve raporlama gibi günlük işleri tek bir yerde toplamayı amaçlıyor.",
     tech: ["JavaScript", "Electron.js", "HTML", "CSS"],
     link: "https://github.com/furkaneneskum/hotel-management-system",
     demo: "",
@@ -44,8 +54,8 @@ export const SITE_PROJECTS = [
     id: "python-pathfinder",
     title: "Python Pathfinder – Oyunlaştırılmış Python Öğrenme Platformu",
     description:
-      "Python öğrenmeyi adım adım ilerleyen bir yol haritasına dönüştüren web platformu. Kullanıcılar dersleri takip edebiliyor, kodlarını doğrudan tarayıcıda çalıştırabiliyor ve ilerlemelerini puan ve seviye sistemiyle görebiliyor. Platform sunucusuz olarak yayında; geliştirme ortamı için isteğe bağlı bir FastAPI backend'i de bulunuyor.",
-    tech: ["Python", "FastAPI", "SQLite", "JavaScript", "Pyodide"],
+      "Python öğrenmeyi adım adım ilerleyen bir yol haritasına dönüştüren web platformu. Dersler takip edilebiliyor, kodlar doğrudan tarayıcıda çalıştırılabiliyor ve ilerleme puan ve seviye sistemiyle görülebiliyor.",
+    tech: ["Python", "JavaScript", "Pyodide", "FastAPI"],
     link: "https://github.com/furkaneneskum/python-pathfinder",
     demo: "https://furkaneneskum.github.io/python-pathfinder/",
     imageUrl:
@@ -55,8 +65,8 @@ export const SITE_PROJECTS = [
     id: "portfoy",
     title: "Kişisel Portföy Sitesi",
     description:
-      "Projelerimi, dijital CV'mi ve iletişim bilgilerimi bir araya getiren kişisel portföy sitesi. Türkçe ve İngilizce dil desteği var. Her güncelleme GitHub Actions ile otomatik olarak yayına alınıyor.",
-    tech: ["React.js", "Vite", "Tailwind CSS", "Firebase", "GitHub Actions"],
+      "Projelerimi, dijital CV'mi ve iletişim bilgilerimi bir araya getiren kişisel web sitem. Türkçe ve İngilizce CV seçeneği bulunuyor.",
+    tech: ["React.js", "Vite", "Tailwind CSS", "Firebase"],
     link: "https://github.com/furkaneneskum/portfoy",
     demo: "https://furkaneneskum.github.io/portfoy/",
     imageUrl: "",

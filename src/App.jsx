@@ -28,8 +28,7 @@ import {
   FileText,
 } from "lucide-react";
 import DigitalCv from "./components/DigitalCv";
-import ContactSection from "./components/ContactSection";
-import Navbar from "./components/Navbar";
+import PublicSite from "./components/PublicSite";
 import { auth, isFirebaseConfigured, firebaseProjectId, checkFirestoreHealth } from "./firebase/config";
 import {
   DEFAULT_PROFILE,
@@ -49,7 +48,7 @@ import {
   updateProject,
 } from "./firebase/portfolioService";
 import { normalizeExternalUrl, normalizeImageUrl, resolveImageUrl, resolveProfileImageUrl, resolveAboutImageUrl } from "./utils/url";
-import { SITE_PROFILE, SITE_SKILLS, SITE_PROJECTS } from "./data/siteContent";
+import { SITE_PROFILE } from "./data/siteContent";
 
 const SECRET_ADMIN_CODE = "furkanadmin";
 
@@ -512,10 +511,10 @@ export default function App() {
     "w-full rounded-lg border border-yellow-500/30 bg-slate-900/70 px-4 py-3 text-sm text-gray-100 outline-none transition-all duration-300 focus:border-yellow-400";
 
   const renderLoading = () => (
-    <div className="flex min-h-screen items-center justify-center bg-slate-900 text-gray-100">
-      <div className="flex items-center gap-3 text-yellow-400">
+    <div className="flex min-h-screen items-center justify-center bg-paper text-ink">
+      <div className="flex items-center gap-3 text-muted">
         <Loader2 className="animate-spin" size={22} />
-        <span>Veriler yukleniyor...</span>
+        <span>Yükleniyor...</span>
       </div>
     </div>
   );
@@ -1307,293 +1306,25 @@ export default function App() {
   }
 
   return (
-    <div className="min-h-screen bg-slate-900 text-gray-100 antialiased selection:bg-yellow-500/30">
-      <div className="pointer-events-none fixed inset-0 -z-10 bg-[radial-gradient(circle_at_20%_10%,rgba(234,179,8,0.14),transparent_35%),radial-gradient(circle_at_80%_20%,rgba(255,255,255,0.06),transparent_30%),linear-gradient(to_bottom_right,#0f172a,#111827,#020617)]" />
-
-      {dataError && (
-        <div className="border-b border-amber-500/30 bg-amber-950/40 px-4 py-2 text-center text-sm text-amber-200">
-          {dataError}
-        </div>
-      )}
-
-      <Navbar profileName={siteProfile.name} onOpenCv={setCvLocale} />
-
-      <main className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-        <section
-          id="hero"
-          className="flex min-h-[88vh] flex-col items-center justify-center text-center"
-        >
-          <div className="mb-8 h-44 w-44 overflow-hidden rounded-full border-2 border-yellow-500/40 shadow-lg shadow-yellow-500/20 sm:h-52 sm:w-52 md:h-60 md:w-60">
-            <img
-              src={resolveProfileImageUrl(siteProfile.profileImageUrl)}
-              alt={siteProfile.name}
-              className="h-full w-full scale-[1.08] object-cover object-[center_18%]"
-            />
-          </div>
-
-          <p className="mb-3 inline-flex items-center gap-2 rounded-full border border-yellow-500/30 bg-yellow-500/10 px-4 py-1 text-xs tracking-[0.18em] text-yellow-400 uppercase">
-            Backend Geliştirme · Yaz Stajına Açık
-          </p>
-
-          <h1 className="font-display text-4xl font-bold leading-tight sm:text-5xl md:text-6xl">
-            {siteProfile.name}
-          </h1>
-          <p className="mt-4 text-lg text-gray-300 sm:text-2xl">{siteProfile.title}</p>
-          <p className="mt-6 max-w-3xl text-base leading-relaxed text-gray-300 sm:text-lg">
-            {siteProfile.slogan}
-          </p>
-
-          <p className="mt-6 max-w-2xl rounded-xl border border-yellow-500/20 bg-slate-800/40 px-5 py-3 text-sm text-gray-300">
-            {SITE_PROFILE.education} · {SITE_PROFILE.location}
-          </p>
-
-          <div className="mt-10 flex flex-col flex-wrap items-center justify-center gap-4 sm:flex-row">
-            <a
-              href="#projeler"
-              className="group inline-flex items-center justify-center gap-2 rounded-xl border border-yellow-400/40 bg-gradient-to-r from-yellow-500 to-amber-400 px-6 py-3 font-semibold text-slate-900 shadow-[0_0_0px_rgba(250,204,21,0.0)] transition-all duration-300 hover:scale-[1.03] hover:shadow-[0_0_30px_rgba(250,204,21,0.35)]"
-            >
-              Projelerimi Gör
-              <ArrowRight size={17} className="transition-transform duration-300 group-hover:translate-x-1" />
-            </a>
-            <button
-              type="button"
-              onClick={() => setCvLocale("tr")}
-              className="group inline-flex items-center justify-center gap-2 rounded-xl border border-yellow-500/50 bg-transparent px-6 py-3 font-semibold text-yellow-400 transition-all duration-300 hover:scale-[1.03] hover:border-yellow-400 hover:bg-yellow-500/10 hover:shadow-[0_0_24px_rgba(250,204,21,0.2)]"
-            >
-              <FileText size={17} />
-              <span className="sm:hidden">CV (TR)</span>
-              <span className="hidden sm:inline">CV Görüntüle (TR)</span>
-            </button>
-            <button
-              type="button"
-              onClick={() => setCvLocale("en")}
-              className="group inline-flex items-center justify-center gap-2 rounded-xl border border-yellow-500/40 bg-slate-800/70 px-6 py-3 font-semibold text-yellow-400 backdrop-blur-md transition-all duration-300 hover:scale-[1.03] hover:bg-slate-700/70 hover:shadow-[0_0_24px_rgba(250,204,21,0.25)]"
-            >
-              <FileText size={17} />
-              <span className="sm:hidden">CV (EN)</span>
-              <span className="hidden sm:inline">View CV (EN)</span>
-            </button>
-            <a
-              href="#iletisim"
-              className="group inline-flex items-center justify-center gap-2 rounded-xl border border-yellow-500/40 bg-slate-800/70 px-6 py-3 font-semibold text-yellow-400 backdrop-blur-md transition-all duration-300 hover:scale-[1.03] hover:bg-slate-700/70 hover:shadow-[0_0_24px_rgba(250,204,21,0.25)]"
-            >
-              İletişime Geç
-              <ArrowRight size={17} className="transition-transform duration-300 group-hover:translate-x-1" />
-            </a>
-          </div>
-        </section>
-
-        <section id="hakkimda" className="py-20" aria-labelledby="about-heading">
-          <div className="grid items-center gap-10 md:grid-cols-2">
-            <div className="relative overflow-hidden rounded-2xl border border-yellow-500/20 bg-slate-800/45 p-2 shadow-2xl backdrop-blur-lg">
-              <img
-                src={resolveAboutImageUrl(siteProfile.aboutImageUrl)}
-                alt="Hakkımda"
-                className="h-[320px] w-full rounded-xl object-cover object-center sm:h-[380px]"
-              />
-            </div>
-
-            <div>
-              <h2 id="about-heading" className="mb-5 font-display text-3xl font-semibold text-yellow-400">
-                Hakkımda
-              </h2>
-              <div className="space-y-4">
-                {SITE_PROFILE.about.map((paragraph) => (
-                  <p key={paragraph} className="leading-relaxed text-gray-300">{paragraph}</p>
-                ))}
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <section id="yetenekler" className="py-20" aria-labelledby="skills-heading">
-          <h2 id="skills-heading" className="mb-8 font-display text-3xl font-semibold text-yellow-400">
-            Yetenekler
-          </h2>
-          <div className="grid gap-6 md:grid-cols-3">
-            {SITE_SKILLS.map((skill) => (
-              <article
-                key={skill.category}
-                className="rounded-2xl border border-yellow-500/30 bg-slate-800/45 p-6 shadow-lg shadow-black/20 backdrop-blur-md transition-all duration-300 hover:scale-[1.02] hover:border-yellow-400/60 hover:shadow-yellow-500/10"
-              >
-                <div className="mb-4 inline-flex items-center gap-2 text-yellow-400">
-                  {skill.icon === "backend" && <Database size={18} />}
-                  {skill.icon === "frontend" && <Layers3 size={18} />}
-                  {skill.icon === "tools" && <Code2 size={18} />}
-                  <h3 className="text-lg font-semibold text-gray-100">{skill.category}</h3>
-                </div>
-                <ul className="space-y-2 text-gray-300">
-                  {skill.items.map((item) => (
-                    <li key={item} className="flex items-center gap-2">
-                      <span className="h-1.5 w-1.5 rounded-full bg-yellow-400" />
-                      {item}
-                    </li>
-                  ))}
-                </ul>
-              </article>
-            ))}
-          </div>
-        </section>
-
-        <section id="projeler" className="py-20" aria-labelledby="projects-heading">
-          <h2 id="projects-heading" className="mb-8 font-display text-3xl font-semibold text-yellow-400">
-            Projeler
-          </h2>
-          {SITE_PROJECTS.length === 0 ? (
-            <p className="text-gray-400">Henüz proje eklenmedi.</p>
-          ) : (
-          <div className="grid gap-6 md:grid-cols-2">
-            {SITE_PROJECTS.map((project) => {
-              const projectLink = normalizeExternalUrl(project.link);
-              return (
-              <article
-                key={project.id}
-                className="relative overflow-hidden rounded-2xl border border-yellow-500/25 bg-slate-800/50 shadow-xl shadow-black/30 backdrop-blur-lg transition-all duration-300 hover:-translate-y-1 hover:border-yellow-400/60 hover:shadow-yellow-500/10"
-              >
-                {project.imageUrl ? (
-                  <img
-                    src={resolveImageUrl(project.imageUrl)}
-                    alt={project.title}
-                    className="h-44 w-full object-cover"
-                    onError={(event) => {
-                      event.currentTarget.style.display = "none";
-                    }}
-                  />
-                ) : (
-                  <div className="flex h-44 items-center justify-center border-b border-yellow-500/10 bg-slate-900/50">
-                    <ImageIcon className="text-yellow-500/60" size={28} />
-                  </div>
-                )}
-                <div className="p-6">
-                  <h3 className="text-xl font-semibold text-gray-100">{project.title}</h3>
-                  <p className="mt-3 text-sm leading-relaxed text-gray-300">
-                    {project.description}
-                  </p>
-                  <div className="mt-4 flex flex-wrap gap-2">
-                    {project.tech?.map((tech) => (
-                      <span
-                        key={tech}
-                        className="rounded-full border border-yellow-500/35 bg-yellow-500/10 px-3 py-1 text-xs text-yellow-300"
-                      >
-                        {tech}
-                      </span>
-                    ))}
-                  </div>
-                  <div className="mt-6 flex flex-wrap gap-3">
-                    {projectLink && (
-                      <a
-                        href={projectLink}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex items-center gap-2 rounded-lg border border-yellow-500/40 px-4 py-2 text-sm font-medium text-yellow-300 transition-all duration-300 hover:bg-yellow-500 hover:text-slate-900"
-                      >
-                        <Github size={16} />
-                        GitHub
-                      </a>
-                    )}
-                    {project.demo && (
-                      <a
-                        href={project.demo}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex items-center gap-2 rounded-lg border border-yellow-500/40 bg-yellow-500/10 px-4 py-2 text-sm font-medium text-yellow-300 transition-all duration-300 hover:bg-yellow-500 hover:text-slate-900"
-                      >
-                        <ArrowRight size={16} />
-                        Canlı Demo
-                      </a>
-                    )}
-                  </div>
-                </div>
-              </article>
-            );
-            })}
-          </div>
-          )}
-        </section>
-
-        <ContactSection
-          profile={siteProfile}
-          contactForm={contactForm}
-          setContactForm={setContactForm}
-          onSubmit={handleContactSubmit}
-          contactSubmitting={contactSubmitting}
-          contactStatus={contactStatus}
-        />
-      </main>
-
+    <>
+      <PublicSite
+        profile={siteProfile}
+        onOpenCv={setCvLocale}
+        notice={dataError}
+        contactProps={{
+          contactForm,
+          setContactForm,
+          onSubmit: handleContactSubmit,
+          contactSubmitting,
+          contactStatus,
+        }}
+      />
       <DigitalCv
         isOpen={Boolean(cvLocale)}
         locale={cvLocale || "tr"}
         onClose={() => setCvLocale(null)}
         profile={siteProfile}
       />
-
-      <footer
-        id="footer"
-        className="mt-10 border-t border-yellow-500/10 bg-slate-950/50 backdrop-blur-xl"
-      >
-        <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-4 py-8 text-center sm:flex-row sm:px-6 lg:px-8 sm:text-left">
-          <div>
-            <p className="text-sm text-gray-300">
-              {SITE_PROFILE.education}
-            </p>
-            <p className="mt-1 text-xs text-gray-500">
-              © {new Date().getFullYear()} {siteProfile.name}
-            </p>
-          </div>
-          <div className="flex flex-wrap items-center justify-center gap-3">
-            <button
-              type="button"
-              onClick={() => setCvLocale("tr")}
-              className="inline-flex items-center gap-2 rounded-full border border-yellow-500/30 px-4 py-2 text-sm text-yellow-400 transition-all duration-300 hover:bg-yellow-500 hover:text-slate-900"
-            >
-              <FileText size={16} />
-              CV (TR)
-            </button>
-            <button
-              type="button"
-              onClick={() => setCvLocale("en")}
-              className="inline-flex items-center gap-2 rounded-full border border-yellow-500/30 px-4 py-2 text-sm text-yellow-400 transition-all duration-300 hover:bg-yellow-500 hover:text-slate-900"
-            >
-              <FileText size={16} />
-              CV (EN)
-            </button>
-            {siteProfile.email && (
-              <a
-                href={`mailto:${siteProfile.email}`}
-                aria-label="E-posta"
-                className="rounded-full border border-yellow-500/30 p-2 text-yellow-400 transition-all duration-300 hover:scale-105 hover:bg-yellow-500 hover:text-slate-900"
-              >
-                <Mail size={18} />
-              </a>
-            )}
-            {normalizeExternalUrl(siteProfile.github) &&
-              normalizeExternalUrl(siteProfile.github) !== "#" && (
-                <a
-                  href={normalizeExternalUrl(siteProfile.github)}
-                  target="_blank"
-                  rel="noreferrer"
-                  aria-label="GitHub"
-                  className="rounded-full border border-yellow-500/30 p-2 text-yellow-400 transition-all duration-300 hover:scale-105 hover:bg-yellow-500 hover:text-slate-900"
-                >
-                  <Github size={18} />
-                </a>
-              )}
-            {normalizeExternalUrl(siteProfile.linkedin) &&
-              normalizeExternalUrl(siteProfile.linkedin) !== "#" && (
-                <a
-                  href={normalizeExternalUrl(siteProfile.linkedin)}
-                  target="_blank"
-                  rel="noreferrer"
-                  aria-label="LinkedIn"
-                  className="rounded-full border border-yellow-500/30 p-2 text-yellow-400 transition-all duration-300 hover:scale-105 hover:bg-yellow-500 hover:text-slate-900"
-                >
-                  <Linkedin size={18} />
-                </a>
-              )}
-          </div>
-        </div>
-      </footer>
-    </div>
+    </>
   );
 }
