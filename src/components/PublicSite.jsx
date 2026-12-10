@@ -235,7 +235,7 @@ function Hero({ profile, onOpenCv }) {
         </div>
 
         <div className="order-1 mx-auto w-full max-w-[22rem] lg:order-2 lg:max-w-none">
-          <div className="relative">
+          <div className="relative isolate">
             <div className="absolute -inset-3 -z-10 rotate-3 rounded-[2rem] bg-accent-soft" aria-hidden="true" />
             <div className="overflow-hidden rounded-[1.75rem] border border-line bg-white shadow-card">
               <img
@@ -355,7 +355,6 @@ function ProjectImage({ project }) {
     <img
       src={resolveImageUrl(project.imageUrl)}
       alt={project.title}
-      loading="lazy"
       onError={() => setFailed(true)}
       className="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]"
     />
