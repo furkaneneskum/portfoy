@@ -26,13 +26,13 @@ export const CV_LOCALES = {
       { name: "İngilizce", level: "İleri", percent: 85 },
     ],
     aboutText:
-      "Yakın Doğu Üniversitesi'nde %100 İngilizce Yazılım Mühendisliği eğitimine 2023 yılında başladım; 1 yıllık İngilizce hazırlık programını tamamladım ve 2. sınıfı başarıyla bitirdim. Python ve JavaScript ile algoritma, veri analizi ve modern web arayüzleri geliştirme alanlarında proje deneyimim bulunmaktadır. Öğrenmeye açık, takım çalışmasına yatkın ve problem çözme odaklı bir geliştirici olmayı hedefliyorum.",
+      "Yakın Doğu Üniversitesi'nde %100 İngilizce Yazılım Mühendisliği eğitimine 2023 yılında başladım; 1 yıllık İngilizce hazırlık programını tamamladım ve şu anda 3. sınıftayım. Backend geliştirme alanında uzmanlaşmayı hedefliyorum; Python ile veritabanı, API tasarımı ve kimlik doğrulama konularında kendimi geliştiriyorum. Masaüstü otel yönetim sistemi ve tarayıcıda çalışan Python öğrenme platformu gibi uçtan uca projeler geliştirdim. Öğrenmeye açık, takım çalışmasına yatkın ve problem çözme odaklı bir geliştirici olmayı hedefliyorum.",
     education: {
       university: "Yakın Doğu Üniversitesi (Near East University)",
       degree: "Yazılım Mühendisliği (İngilizce)",
       period: "2023 — Devam",
       detail:
-        "1 yıl İngilizce hazırlık programı tamamlandı. Bölümde 2. sınıf başarıyla tamamlandı.",
+        "1 yıl İngilizce hazırlık programı tamamlandı. Şu anda 3. sınıf öğrencisi.",
     },
     goalText:
       "Yazılım mühendisliği alanında proje deneyimi kazanarak teorik bilgimi pratiğe dönüştürmeyi amaçlıyorum. Kurumsal veya girişim ortamında modern teknolojilerle sürdürülebilir, kullanıcı odaklı yazılım çözümleri geliştirmek istiyorum.",
@@ -64,13 +64,13 @@ export const CV_LOCALES = {
       { name: "English", level: "Advanced", percent: 85 },
     ],
     aboutText:
-      "I began my 100% English Software Engineering program at Near East University in 2023, completed a one-year English preparatory program, and successfully finished my second year of the major. I have project experience in algorithms, data analysis, and modern web interfaces using Python and JavaScript. I aim to grow as an eager learner, team player, and problem-solving developer.",
+      "I began my 100% English Software Engineering program at Near East University in 2023, completed a one-year English preparatory program, and I am currently in my third year. I aim to specialize in backend development and am strengthening my skills in Python, databases, API design, and authentication. I have built end-to-end projects such as a desktop hotel management system and an in-browser Python learning platform. I aim to grow as an eager learner, team player, and problem-solving developer.",
     education: {
       university: "Near East University",
       degree: "Software Engineering (English)",
       period: "2023 — Present",
       detail:
-        "One-year English preparatory program completed. Second year of the major completed successfully.",
+        "One-year English preparatory program completed. Currently a third-year student.",
     },
     goalText:
       "I aim to turn theoretical knowledge into practice through project experience in software engineering. I want to build sustainable, user-focused software solutions with modern technologies in corporate or startup environments.",
