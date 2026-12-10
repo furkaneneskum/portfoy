@@ -3,7 +3,7 @@ export const CV_LOCALES = {
     modalTitle: "Dijital CV",
     printLabel: "PDF Olarak Yazdır / İndir",
     closeLabel: "Kapat",
-    title: "Yazılım Mühendisi (Öğrenci)",
+    title: "Yazılım Mühendisliği Öğrencisi | Backend Geliştirme",
     emailMissing: "E-posta eklenmedi",
     linkedinLabel: "LinkedIn Profili",
     githubLabel: "GitHub Profili",
@@ -35,13 +35,13 @@ export const CV_LOCALES = {
         "1 yıl İngilizce hazırlık programı tamamlandı. Şu anda 3. sınıf öğrencisi.",
     },
     goalText:
-      "Yazılım mühendisliği alanında proje deneyimi kazanarak teorik bilgimi pratiğe dönüştürmeyi amaçlıyorum. Kurumsal veya girişim ortamında modern teknolojilerle sürdürülebilir, kullanıcı odaklı yazılım çözümleri geliştirmek istiyorum.",
+      "Backend geliştirme alanında uzmanlaşmayı hedefliyorum. Python, veritabanları, API tasarımı ve kimlik doğrulama konularında temelimi güçlendiriyorum ve backend alanında yaz stajı fırsatlarına açığım.",
   },
   en: {
     modalTitle: "Digital CV",
     printLabel: "Print / Save as PDF",
     closeLabel: "Close",
-    title: "Software Engineer (Student)",
+    title: "Software Engineering Student | Backend Development",
     emailMissing: "Email not provided",
     linkedinLabel: "LinkedIn Profile",
     githubLabel: "GitHub Profile",
@@ -73,17 +73,17 @@ export const CV_LOCALES = {
         "One-year English preparatory program completed. Currently a third-year student.",
     },
     goalText:
-      "I aim to turn theoretical knowledge into practice through project experience in software engineering. I want to build sustainable, user-focused software solutions with modern technologies in corporate or startup environments.",
+      "I aim to specialize in backend development. I am strengthening my foundations in Python, databases, API design, and authentication, and I am open to backend summer internship opportunities.",
   },
 };
 
 export const CV_TOOLS = [
-  "React",
-  "Vite",
-  "Tailwind CSS",
+  "FastAPI",
+  "SQLite",
+  "React.js",
+  "Electron.js",
   "Firebase",
   "Git",
-  "GitHub",
-  "Pandas",
-  "Matplotlib",
+  "GitHub Actions",
+  "Tailwind CSS",
 ];

@@ -49,6 +49,7 @@ import {
   updateProject,
 } from "./firebase/portfolioService";
 import { normalizeExternalUrl, normalizeImageUrl, resolveImageUrl, resolveProfileImageUrl, resolveAboutImageUrl } from "./utils/url";
+import { SITE_PROFILE, SITE_SKILLS, SITE_PROJECTS } from "./data/siteContent";
 
 const SECRET_ADMIN_CODE = "furkanadmin";
 
@@ -504,6 +505,8 @@ export default function App() {
   const handleDeleteMessage = async (id) => {
     await deleteMessage(id);
   };
+
+  const siteProfile = { ...profile, ...SITE_PROFILE, about: SITE_PROFILE.about.join(" ") };
 
   const inputClass =
     "w-full rounded-lg border border-yellow-500/30 bg-slate-900/70 px-4 py-3 text-sm text-gray-100 outline-none transition-all duration-300 focus:border-yellow-400";
@@ -1313,7 +1316,7 @@ export default function App() {
         </div>
       )}
 
-      <Navbar profileName={profile.name} onOpenCv={setCvLocale} />
+      <Navbar profileName={siteProfile.name} onOpenCv={setCvLocale} />
 
       <main className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <section
@@ -1322,27 +1325,26 @@ export default function App() {
         >
           <div className="mb-8 h-44 w-44 overflow-hidden rounded-full border-2 border-yellow-500/40 shadow-lg shadow-yellow-500/20 sm:h-52 sm:w-52 md:h-60 md:w-60">
             <img
-              src={resolveProfileImageUrl(profile.profileImageUrl)}
-              alt={profile.name}
+              src={resolveProfileImageUrl(siteProfile.profileImageUrl)}
+              alt={siteProfile.name}
               className="h-full w-full scale-[1.08] object-cover object-[center_18%]"
             />
           </div>
 
           <p className="mb-3 inline-flex items-center gap-2 rounded-full border border-yellow-500/30 bg-yellow-500/10 px-4 py-1 text-xs tracking-[0.18em] text-yellow-400 uppercase">
-            Kişisel Portföy
+            Backend Geliştirme · Yaz Stajına Açık
           </p>
 
           <h1 className="font-display text-4xl font-bold leading-tight sm:text-5xl md:text-6xl">
-            {profile.name}
+            {siteProfile.name}
           </h1>
-          <p className="mt-4 text-lg text-gray-300 sm:text-2xl">{profile.title}</p>
+          <p className="mt-4 text-lg text-gray-300 sm:text-2xl">{siteProfile.title}</p>
           <p className="mt-6 max-w-3xl text-base leading-relaxed text-gray-300 sm:text-lg">
-            {profile.slogan}
+            {siteProfile.slogan}
           </p>
 
           <p className="mt-6 max-w-2xl rounded-xl border border-yellow-500/20 bg-slate-800/40 px-5 py-3 text-sm text-gray-300">
-            Projelerimi, yeteneklerimi ve çalışmalarımı bu sitede paylaşıyorum. CV&apos;mi
-            inceleyebilir veya doğrudan iletişime geçebilirsiniz.
+            {SITE_PROFILE.education} · {SITE_PROFILE.location}
           </p>
 
           <div className="mt-10 flex flex-col flex-wrap items-center justify-center gap-4 sm:flex-row">
@@ -1385,7 +1387,7 @@ export default function App() {
           <div className="grid items-center gap-10 md:grid-cols-2">
             <div className="relative overflow-hidden rounded-2xl border border-yellow-500/20 bg-slate-800/45 p-2 shadow-2xl backdrop-blur-lg">
               <img
-                src={resolveAboutImageUrl(profile.aboutImageUrl)}
+                src={resolveAboutImageUrl(siteProfile.aboutImageUrl)}
                 alt="Hakkımda"
                 className="h-[320px] w-full rounded-xl object-cover object-center sm:h-[380px]"
               />
@@ -1395,7 +1397,11 @@ export default function App() {
               <h2 id="about-heading" className="mb-5 font-display text-3xl font-semibold text-yellow-400">
                 Hakkımda
               </h2>
-              <p className="leading-relaxed text-gray-300">{profile.about}</p>
+              <div className="space-y-4">
+                {SITE_PROFILE.about.map((paragraph) => (
+                  <p key={paragraph} className="leading-relaxed text-gray-300">{paragraph}</p>
+                ))}
+              </div>
             </div>
           </div>
         </section>
@@ -1405,16 +1411,15 @@ export default function App() {
             Yetenekler
           </h2>
           <div className="grid gap-6 md:grid-cols-3">
-            {skills.map((skill) => (
+            {SITE_SKILLS.map((skill) => (
               <article
                 key={skill.category}
                 className="rounded-2xl border border-yellow-500/30 bg-slate-800/45 p-6 shadow-lg shadow-black/20 backdrop-blur-md transition-all duration-300 hover:scale-[1.02] hover:border-yellow-400/60 hover:shadow-yellow-500/10"
               >
                 <div className="mb-4 inline-flex items-center gap-2 text-yellow-400">
-                  {skill.category === "Ana Diller" && <Code2 size={18} />}
-                  {skill.category === "Frontend" && <Layers3 size={18} />}
-                  {(skill.category === "Temel Mühendislik" ||
-                    skill.category === "Temel Muhendislik") && <Database size={18} />}
+                  {skill.icon === "backend" && <Database size={18} />}
+                  {skill.icon === "frontend" && <Layers3 size={18} />}
+                  {skill.icon === "tools" && <Code2 size={18} />}
                   <h3 className="text-lg font-semibold text-gray-100">{skill.category}</h3>
                 </div>
                 <ul className="space-y-2 text-gray-300">
@@ -1434,11 +1439,11 @@ export default function App() {
           <h2 id="projects-heading" className="mb-8 font-display text-3xl font-semibold text-yellow-400">
             Projeler
           </h2>
-          {projects.length === 0 ? (
+          {SITE_PROJECTS.length === 0 ? (
             <p className="text-gray-400">Henüz proje eklenmedi.</p>
           ) : (
           <div className="grid gap-6 md:grid-cols-2">
-            {projects.map((project) => {
+            {SITE_PROJECTS.map((project) => {
               const projectLink = normalizeExternalUrl(project.link);
               return (
               <article
@@ -1474,21 +1479,30 @@ export default function App() {
                       </span>
                     ))}
                   </div>
-                  {projectLink && projectLink !== "#" ? (
-                    <a
-                      href={projectLink}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="mt-6 inline-flex items-center gap-2 rounded-lg border border-yellow-500/40 px-4 py-2 text-sm font-medium text-yellow-300 transition-all duration-300 hover:bg-yellow-500 hover:text-slate-900"
-                    >
-                      <Github size={16} />
-                      Projeyi İncele
-                    </a>
-                  ) : (
-                    <span className="mt-6 inline-flex items-center gap-2 rounded-lg border border-yellow-500/20 px-4 py-2 text-sm text-gray-500">
-                      Link eklenmedi
-                    </span>
-                  )}
+                  <div className="mt-6 flex flex-wrap gap-3">
+                    {projectLink && (
+                      <a
+                        href={projectLink}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-2 rounded-lg border border-yellow-500/40 px-4 py-2 text-sm font-medium text-yellow-300 transition-all duration-300 hover:bg-yellow-500 hover:text-slate-900"
+                      >
+                        <Github size={16} />
+                        GitHub
+                      </a>
+                    )}
+                    {project.demo && (
+                      <a
+                        href={project.demo}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-2 rounded-lg border border-yellow-500/40 bg-yellow-500/10 px-4 py-2 text-sm font-medium text-yellow-300 transition-all duration-300 hover:bg-yellow-500 hover:text-slate-900"
+                      >
+                        <ArrowRight size={16} />
+                        Canlı Demo
+                      </a>
+                    )}
+                  </div>
                 </div>
               </article>
             );
@@ -1498,7 +1512,7 @@ export default function App() {
         </section>
 
         <ContactSection
-          profile={profile}
+          profile={siteProfile}
           contactForm={contactForm}
           setContactForm={setContactForm}
           onSubmit={handleContactSubmit}
@@ -1511,7 +1525,7 @@ export default function App() {
         isOpen={Boolean(cvLocale)}
         locale={cvLocale || "tr"}
         onClose={() => setCvLocale(null)}
-        profile={profile}
+        profile={siteProfile}
       />
 
       <footer
@@ -1521,10 +1535,10 @@ export default function App() {
         <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-4 py-8 text-center sm:flex-row sm:px-6 lg:px-8 sm:text-left">
           <div>
             <p className="text-sm text-gray-300">
-              Yakın Doğu Üniversitesi — Yazılım Mühendisliği (İngilizce) · 2. sınıf tamamlandı
+              {SITE_PROFILE.education}
             </p>
             <p className="mt-1 text-xs text-gray-500">
-              © {new Date().getFullYear()} {profile.name}
+              © {new Date().getFullYear()} {siteProfile.name}
             </p>
           </div>
           <div className="flex flex-wrap items-center justify-center gap-3">
@@ -1544,19 +1558,19 @@ export default function App() {
               <FileText size={16} />
               CV (EN)
             </button>
-            {profile.email && (
+            {siteProfile.email && (
               <a
-                href={`mailto:${profile.email}`}
+                href={`mailto:${siteProfile.email}`}
                 aria-label="E-posta"
                 className="rounded-full border border-yellow-500/30 p-2 text-yellow-400 transition-all duration-300 hover:scale-105 hover:bg-yellow-500 hover:text-slate-900"
               >
                 <Mail size={18} />
               </a>
             )}
-            {normalizeExternalUrl(profile.github) &&
-              normalizeExternalUrl(profile.github) !== "#" && (
+            {normalizeExternalUrl(siteProfile.github) &&
+              normalizeExternalUrl(siteProfile.github) !== "#" && (
                 <a
-                  href={normalizeExternalUrl(profile.github)}
+                  href={normalizeExternalUrl(siteProfile.github)}
                   target="_blank"
                   rel="noreferrer"
                   aria-label="GitHub"
@@ -1565,10 +1579,10 @@ export default function App() {
                   <Github size={18} />
                 </a>
               )}
-            {normalizeExternalUrl(profile.linkedin) &&
-              normalizeExternalUrl(profile.linkedin) !== "#" && (
+            {normalizeExternalUrl(siteProfile.linkedin) &&
+              normalizeExternalUrl(siteProfile.linkedin) !== "#" && (
                 <a
-                  href={normalizeExternalUrl(profile.linkedin)}
+                  href={normalizeExternalUrl(siteProfile.linkedin)}
                   target="_blank"
                   rel="noreferrer"
                   aria-label="LinkedIn"
