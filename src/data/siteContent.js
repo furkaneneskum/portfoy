@@ -62,6 +62,17 @@ export const SITE_PROJECTS = [
       "https://raw.githubusercontent.com/furkaneneskum/python-pathfinder/HEAD/assets/screenshots/01-landing.png",
   },
   {
+    id: "kafe-qr-menu",
+    title: "Kafe QR Menü ve Sipariş Sistemi",
+    description:
+      "Kafeler için geliştirdiğim QR kodlu menü ve sipariş uygulaması. Müşteri masadaki QR kodu okutup fotoğraflı ve fiyatlı menüden sipariş verebiliyor; personel siparişleri, menüyü, masaları ve günlük raporu tek bir panelden takip ediyor.",
+    tech: ["Python", "FastAPI", "SQLite", "JavaScript"],
+    link: "https://github.com/furkaneneskum/kafe-qr-menu",
+    demo: "https://kafe-qr-menu-production.up.railway.app",
+    imageUrl:
+      "https://raw.githubusercontent.com/furkaneneskum/kafe-qr-menu/HEAD/docs/screenshots/musteri-menu.png",
+  },
+  {
     id: "portfoy",
     title: "Kişisel Portföy Sitesi",
     description:
