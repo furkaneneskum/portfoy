@@ -73,6 +73,17 @@ export const SITE_PROJECTS = [
       "https://raw.githubusercontent.com/furkaneneskum/kafe-qr-menu/HEAD/docs/screenshots/musteri-menu.png",
   },
   {
+    id: "borsa-kulubu",
+    title: "Borsa Kulübü",
+    description:
+      "Arkadaş gruplarının sanal parayla yarıştığı bir borsa simülasyonu geliştirdim. FastAPI ve SQLite ile API ve veritabanı tasarımı, parola ve oturum güvenliği, işlemlerin doğru kaydedilmesi ve uçtan uca tarayıcı testleri üzerinde çalıştım. Arayüz kütüphanesiz JavaScript ve SVG grafiklerle hazırlandı; telefonda ve bilgisayarda kullanılabiliyor.",
+    tech: ["Python", "FastAPI", "SQLite", "JavaScript"],
+    link: "https://github.com/furkaneneskum/borsa-kulubu",
+    demo: "https://borsa-kulubu.onrender.com",
+    imageUrl:
+      "https://raw.githubusercontent.com/furkaneneskum/borsa-kulubu/HEAD/docs/screenshots/masaustu-portfoy.png",
+  },
+  {
     id: "portfoy",
     title: "Kişisel Portföy Sitesi",
     description:
