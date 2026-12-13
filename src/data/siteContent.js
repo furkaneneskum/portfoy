@@ -49,6 +49,14 @@ export const SITE_PROJECTS = [
     demo: "",
     imageUrl:
       "https://raw.githubusercontent.com/furkaneneskum/hotel-management-system/HEAD/docs/screenshots/anasayfa.png",
+    images: [
+      "https://raw.githubusercontent.com/furkaneneskum/hotel-management-system/HEAD/docs/screenshots/anasayfa.png",
+      "https://raw.githubusercontent.com/furkaneneskum/hotel-management-system/HEAD/docs/screenshots/rezervasyonlar.png",
+      "https://raw.githubusercontent.com/furkaneneskum/hotel-management-system/HEAD/docs/screenshots/yeni-rezervasyon.png",
+      "https://raw.githubusercontent.com/furkaneneskum/hotel-management-system/HEAD/docs/screenshots/odalar.png",
+      "https://raw.githubusercontent.com/furkaneneskum/hotel-management-system/HEAD/docs/screenshots/takvim.png",
+      "https://raw.githubusercontent.com/furkaneneskum/hotel-management-system/HEAD/docs/screenshots/raporlar.png",
+    ],
   },
   {
     id: "python-pathfinder",
@@ -60,6 +68,14 @@ export const SITE_PROJECTS = [
     demo: "https://furkaneneskum.github.io/python-pathfinder/",
     imageUrl:
       "https://raw.githubusercontent.com/furkaneneskum/python-pathfinder/HEAD/assets/screenshots/01-landing.png",
+    images: [
+      "https://raw.githubusercontent.com/furkaneneskum/python-pathfinder/HEAD/assets/screenshots/01-landing.png",
+      "https://raw.githubusercontent.com/furkaneneskum/python-pathfinder/HEAD/assets/screenshots/02-dashboard.png",
+      "https://raw.githubusercontent.com/furkaneneskum/python-pathfinder/HEAD/assets/screenshots/03-staircase.png",
+      "https://raw.githubusercontent.com/furkaneneskum/python-pathfinder/HEAD/assets/screenshots/05-command-center.png",
+      "https://raw.githubusercontent.com/furkaneneskum/python-pathfinder/HEAD/assets/screenshots/07-code-lab.png",
+      "https://raw.githubusercontent.com/furkaneneskum/python-pathfinder/HEAD/assets/screenshots/09-mobile.png",
+    ],
   },
   {
     id: "kafe-qr-menu",
@@ -71,6 +87,14 @@ export const SITE_PROJECTS = [
     demo: "https://kafe-qr-menu-74pw.onrender.com",
     imageUrl:
       "https://raw.githubusercontent.com/furkaneneskum/kafe-qr-menu/HEAD/docs/screenshots/musteri-menu.png",
+    images: [
+      "https://raw.githubusercontent.com/furkaneneskum/kafe-qr-menu/HEAD/docs/screenshots/musteri-menu.png",
+      "https://raw.githubusercontent.com/furkaneneskum/kafe-qr-menu/HEAD/docs/screenshots/musteri-menu-yiyecek-tatli.png",
+      "https://raw.githubusercontent.com/furkaneneskum/kafe-qr-menu/HEAD/docs/screenshots/musteri-sepet.png",
+      "https://raw.githubusercontent.com/furkaneneskum/kafe-qr-menu/HEAD/docs/screenshots/panel-siparisler.png",
+      "https://raw.githubusercontent.com/furkaneneskum/kafe-qr-menu/HEAD/docs/screenshots/panel-menu.png",
+      "https://raw.githubusercontent.com/furkaneneskum/kafe-qr-menu/HEAD/docs/screenshots/panel-rapor.png",
+    ],
   },
   {
     id: "borsa-kulubu",
@@ -82,6 +106,14 @@ export const SITE_PROJECTS = [
     demo: "https://borsa-kulubu.onrender.com",
     imageUrl:
       "https://raw.githubusercontent.com/furkaneneskum/borsa-kulubu/HEAD/docs/screenshots/masaustu-portfoy.png",
+    images: [
+      "https://raw.githubusercontent.com/furkaneneskum/borsa-kulubu/HEAD/docs/screenshots/masaustu-portfoy.png",
+      "https://raw.githubusercontent.com/furkaneneskum/borsa-kulubu/HEAD/docs/screenshots/2-portfoy.png",
+      "https://raw.githubusercontent.com/furkaneneskum/borsa-kulubu/HEAD/docs/screenshots/5-siralama.png",
+      "https://raw.githubusercontent.com/furkaneneskum/borsa-kulubu/HEAD/docs/screenshots/4-hisse.png",
+      "https://raw.githubusercontent.com/furkaneneskum/borsa-kulubu/HEAD/docs/screenshots/3-piyasa.png",
+      "https://raw.githubusercontent.com/furkaneneskum/borsa-kulubu/HEAD/docs/screenshots/6-gecmis.png",
+    ],
   },
   {
     id: "berber-randevu",
@@ -93,6 +125,14 @@ export const SITE_PROJECTS = [
     demo: "https://berber-randevu-nav6.onrender.com",
     imageUrl:
       "https://raw.githubusercontent.com/furkaneneskum/berber-randevu/HEAD/docs/kapak.png",
+    images: [
+      "https://raw.githubusercontent.com/furkaneneskum/berber-randevu/HEAD/docs/dukkanlar.png",
+      "https://raw.githubusercontent.com/furkaneneskum/berber-randevu/HEAD/docs/musteri.png",
+      "https://raw.githubusercontent.com/furkaneneskum/berber-randevu/HEAD/docs/onay.png",
+      "https://raw.githubusercontent.com/furkaneneskum/berber-randevu/HEAD/docs/panel.png",
+      "https://raw.githubusercontent.com/furkaneneskum/berber-randevu/HEAD/docs/takvim.png",
+      "https://raw.githubusercontent.com/furkaneneskum/berber-randevu/HEAD/docs/ciro.png",
+    ],
   },
   {
     id: "portfoy",

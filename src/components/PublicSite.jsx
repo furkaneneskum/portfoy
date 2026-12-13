@@ -333,9 +333,12 @@ function Skills() {
 }
 
 function ProjectImage({ project }) {
-  const [failed, setFailed] = useState(false);
+  const gallery = project.images?.length ? project.images : project.imageUrl ? [project.imageUrl] : [];
+  const [index, setIndex] = useState(0);
+  const [failed, setFailed] = useState({});
+  const current = gallery[index];
 
-  if (!project.imageUrl || failed) {
+  if (!current || failed[current]) {
     return (
       <div className="relative flex h-full w-full items-center justify-center overflow-hidden bg-gradient-to-br from-accent to-ink">
         <div
@@ -352,12 +355,28 @@ function ProjectImage({ project }) {
   }
 
   return (
-    <img
-      src={resolveImageUrl(project.imageUrl)}
-      alt={project.title}
-      onError={() => setFailed(true)}
-      className="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]"
-    />
+    <div className="relative h-full w-full">
+      <img
+        src={resolveImageUrl(current)}
+        alt={`${project.title} ekran görüntüsü ${index + 1}`}
+        onError={() => setFailed((prev) => ({ ...prev, [current]: true }))}
+        className="h-full w-full object-cover object-top"
+      />
+      {gallery.length > 1 && (
+        <div className="absolute inset-x-0 bottom-0 flex items-center justify-center gap-1.5 bg-gradient-to-t from-black/40 to-transparent px-3 pb-2.5 pt-8">
+          {gallery.map((src, i) => (
+            <button
+              key={src}
+              type="button"
+              onClick={() => setIndex(i)}
+              aria-label={`${i + 1}. görseli göster`}
+              aria-current={i === index}
+              className={`h-1.5 rounded-full transition-all ${i === index ? "w-6 bg-white" : "w-1.5 bg-white/60 hover:bg-white"}`}
+            />
+          ))}
+        </div>
+      )}
+    </div>
   );
 }
 
