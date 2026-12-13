@@ -84,6 +84,17 @@ export const SITE_PROJECTS = [
       "https://raw.githubusercontent.com/furkaneneskum/borsa-kulubu/HEAD/docs/screenshots/masaustu-portfoy.png",
   },
   {
+    id: "berber-randevu",
+    title: "Berber Randevu Sistemi",
+    description:
+      "Berber ve kuaför dükkânları için geliştirdiğim randevu sitesi. Müşteri dükkânı ve berberi seçip boş saatten üyelik açmadan randevu alıyor; her dükkân randevularını, günlük cirosunu ve takvimini kendi panelinden görüyor. Canlı demodaki dükkânlar örnektir; site uyku modundaysa ilk açılış yaklaşık bir dakika sürebilir.",
+    tech: ["Python", "FastAPI", "SQLite", "JavaScript"],
+    link: "https://github.com/furkaneneskum/berber-randevu",
+    demo: "https://berber-randevu-nav6.onrender.com",
+    imageUrl:
+      "https://raw.githubusercontent.com/furkaneneskum/berber-randevu/HEAD/docs/kapak.png",
+  },
+  {
     id: "portfoy",
     title: "Kişisel Portföy Sitesi",
     description:
