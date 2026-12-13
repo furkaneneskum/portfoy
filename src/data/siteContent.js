@@ -62,14 +62,14 @@ export const SITE_PROJECTS = [
     id: "python-pathfinder",
     title: "Python Pathfinder – Oyunlaştırılmış Python Öğrenme Platformu",
     description:
-      "Python öğrenmeyi adım adım ilerleyen bir yol haritasına dönüştüren web platformu. Dersler takip edilebiliyor, kodlar doğrudan tarayıcıda çalıştırılabiliyor ve ilerleme puan ve seviye sistemiyle görülebiliyor.",
-    tech: ["Python", "JavaScript", "Pyodide", "FastAPI"],
+      "Python'u sıfırdan, adım adım ve yazarak öğrenmek için hazırladığım web sitesi. 20 ders, kısa testler ve bölüm görevleri var; örnekler tarayıcıda çalışıyor, kurulum gerekmiyor. İlerleme XP ve günlük seriyle takip ediliyor.",
+    tech: ["Python", "JavaScript", "Pyodide", "HTML", "CSS"],
     link: "https://github.com/furkaneneskum/python-pathfinder",
     demo: "https://furkaneneskum.github.io/python-pathfinder/",
     imageUrl:
-      "https://raw.githubusercontent.com/furkaneneskum/python-pathfinder/HEAD/assets/screenshots/01-landing.png",
+      "https://raw.githubusercontent.com/furkaneneskum/python-pathfinder/HEAD/assets/screenshots/01-giris.png",
     images: [
-      "https://raw.githubusercontent.com/furkaneneskum/python-pathfinder/HEAD/assets/screenshots/01-landing.png",
+      "https://raw.githubusercontent.com/furkaneneskum/python-pathfinder/HEAD/assets/screenshots/01-giris.png",
       "https://raw.githubusercontent.com/furkaneneskum/python-pathfinder/HEAD/assets/screenshots/02-dashboard.png",
       "https://raw.githubusercontent.com/furkaneneskum/python-pathfinder/HEAD/assets/screenshots/03-staircase.png",
       "https://raw.githubusercontent.com/furkaneneskum/python-pathfinder/HEAD/assets/screenshots/05-command-center.png",
