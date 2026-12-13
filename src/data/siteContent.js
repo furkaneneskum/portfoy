@@ -63,9 +63,9 @@ export const SITE_PROJECTS = [
   },
   {
     id: "kafe-qr-menu",
-    title: "Kafe QR Menü ve Sipariş Sistemi",
+    title: "Cafe QR Menu and Ordering System",
     description:
-      "Kafeler için geliştirdiğim QR kodlu menü ve sipariş uygulaması. Müşteri masadaki QR kodu okutup fotoğraflı ve fiyatlı menüden sipariş verebiliyor; personel siparişleri, menüyü, masaları ve günlük raporu tek bir panelden takip ediyor.",
+      "Kafeler için geliştirdiğim QR kodlu menü ve sipariş uygulaması. Müşteri masadaki QR kodu okutup fotoğraflı menüden sipariş verir, garson çağırır ve anı fotoğrafı bırakır; personel siparişleri, menüyü, masaları ve raporu tek bir panelden yönetir. Python, FastAPI ve SQLite ile geliştirdim, Render üzerinde yayınladım.",
     tech: ["Python", "FastAPI", "SQLite", "JavaScript"],
     link: "https://github.com/furkaneneskum/kafe-qr-menu",
     demo: "https://kafe-qr-menu-74pw.onrender.com",
