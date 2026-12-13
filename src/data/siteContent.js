@@ -126,12 +126,12 @@ export const SITE_PROJECTS = [
     imageUrl:
       "https://raw.githubusercontent.com/furkaneneskum/berber-randevu/HEAD/docs/kapak.png",
     images: [
-      "https://raw.githubusercontent.com/furkaneneskum/berber-randevu/HEAD/docs/dukkanlar.png",
-      "https://raw.githubusercontent.com/furkaneneskum/berber-randevu/HEAD/docs/musteri.png",
-      "https://raw.githubusercontent.com/furkaneneskum/berber-randevu/HEAD/docs/onay.png",
-      "https://raw.githubusercontent.com/furkaneneskum/berber-randevu/HEAD/docs/panel.png",
-      "https://raw.githubusercontent.com/furkaneneskum/berber-randevu/HEAD/docs/takvim.png",
-      "https://raw.githubusercontent.com/furkaneneskum/berber-randevu/HEAD/docs/ciro.png",
+      "https://raw.githubusercontent.com/furkaneneskum/berber-randevu/HEAD/docs/genis/dukkanlar.png",
+      "https://raw.githubusercontent.com/furkaneneskum/berber-randevu/HEAD/docs/genis/musteri.png",
+      "https://raw.githubusercontent.com/furkaneneskum/berber-randevu/HEAD/docs/genis/onay.png",
+      "https://raw.githubusercontent.com/furkaneneskum/berber-randevu/HEAD/docs/genis/panel.png",
+      "https://raw.githubusercontent.com/furkaneneskum/berber-randevu/HEAD/docs/genis/takvim.png",
+      "https://raw.githubusercontent.com/furkaneneskum/berber-randevu/HEAD/docs/genis/ciro.png",
     ],
   },
   {
