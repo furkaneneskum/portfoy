@@ -68,7 +68,7 @@ export const SITE_PROJECTS = [
       "Kafeler için geliştirdiğim QR kodlu menü ve sipariş uygulaması. Müşteri masadaki QR kodu okutup fotoğraflı ve fiyatlı menüden sipariş verebiliyor; personel siparişleri, menüyü, masaları ve günlük raporu tek bir panelden takip ediyor.",
     tech: ["Python", "FastAPI", "SQLite", "JavaScript"],
     link: "https://github.com/furkaneneskum/kafe-qr-menu",
-    demo: "https://kafe-qr-menu-production.up.railway.app",
+    demo: "https://kafe-qr-menu-74pw.onrender.com",
     imageUrl:
       "https://raw.githubusercontent.com/furkaneneskum/kafe-qr-menu/HEAD/docs/screenshots/musteri-menu.png",
   },
