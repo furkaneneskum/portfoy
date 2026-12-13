@@ -74,9 +74,9 @@ export const SITE_PROJECTS = [
   },
   {
     id: "borsa-kulubu",
-    title: "Borsa Kulübü",
+    title: "Virtual Stock Club",
     description:
-      "Arkadaş gruplarının sanal parayla yarıştığı bir borsa simülasyonu geliştirdim. FastAPI ve SQLite ile API ve veritabanı tasarımı, parola ve oturum güvenliği, işlemlerin doğru kaydedilmesi ve uçtan uca tarayıcı testleri üzerinde çalıştım. Arayüz kütüphanesiz JavaScript ve SVG grafiklerle hazırlandı; telefonda ve bilgisayarda kullanılabiliyor.",
+      "Arkadaş gruplarının sanal parayla yarıştığı bir borsa simülasyonu geliştirdim. Kulüp kurma, davet koduyla katılma, hisse alıp satma, sıralama ve fiyat grafikleri var. FastAPI ve SQLite ile API ve veritabanı tasarımı, parola ve oturum güvenliği ve uçtan uca tarayıcı testleri üzerinde çalıştım. Arayüz kütüphanesiz JavaScript ve SVG grafiklerle hazırlandı; telefonda ve bilgisayarda kullanılabiliyor. Canlı demoda kayıt gerekmez; site uyku modundaysa ilk açılış yaklaşık bir dakika sürebilir.",
     tech: ["Python", "FastAPI", "SQLite", "JavaScript"],
     link: "https://github.com/furkaneneskum/borsa-kulubu",
     demo: "https://borsa-kulubu.onrender.com",
