@@ -41,9 +41,9 @@ export const SITE_SKILLS = [
 export const SITE_PROJECTS = [
   {
     id: "hotel-management-system",
-    title: "ATA LİFE Guest House – Otel Yönetim Sistemi",
+    title: "ATA LIFE Guest House – Hotel Management System",
     description:
-      "Bir pansiyon için hazırladığım masaüstü otel yönetim uygulaması. Rezervasyon, oda takibi, ödeme ve raporlama gibi günlük işleri tek bir yerde toplamayı amaçlıyor.",
+      "Bir pansiyon için hazırladığım masaüstü otel yönetim uygulaması. Rezervasyon, oda durumu, takvim, ödeme takibi ve raporlamayı tek bir yerde topluyor. Sade siyah temalı arayüzünde resepsiyon işleri anasayfadan tek tıkla yapılabiliyor; çakışan rezervasyonları engelleme, rol bazlı yetkilendirme ve PDF/CSV rapor çıktısı da var.",
     tech: ["JavaScript", "Electron.js", "HTML", "CSS"],
     link: "https://github.com/furkaneneskum/hotel-management-system",
     demo: "",
