@@ -89,6 +89,7 @@ export const SITE_PROJECTS = [
       "/projects/screens/kafe-qr-menu-musteri-menu.webp",
       "/projects/screens/kafe-qr-menu-musteri-sepet.webp",
       "/projects/screens/kafe-qr-menu-panel-siparisler.webp",
+      "/projects/screens/kafe-qr-menu-panel-rapor.webp",
     ],
   },
   {
@@ -152,7 +153,7 @@ export const SITE_PROJECTS = [
     id: "portfoy",
     title: "Kişisel Portföy Sitesi",
     description:
-      "Projelerimi, dijital CV'mi ve iletişim bilgilerimi bir araya getiren kişisel web sitem. Her proje kartında ekran görüntüleri, canlı demo ve kaynak kod bağlantıları var; Türkçe ve İngilizce CV seçeneği bulunuyor.",
+      "Projelerimi, dijital CV'mi ve iletişim bilgilerimi bir araya getiren kişisel web sitem. Her projede ekran görüntüleri, canlı demo ve kaynak kod bağlantıları var; site Türkçe ve İngilizce olarak kullanılabiliyor, açık ve koyu tema seçeneği bulunuyor.",
     tech: ["React", "Vite", "Tailwind CSS", "Firebase"],
     link: "https://github.com/furkaneneskum/portfoy",
     demo: "https://furkaneneskum.github.io/portfoy/",

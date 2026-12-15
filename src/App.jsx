@@ -90,7 +90,7 @@ export default function App() {
     subject: "",
     message: "",
   });
-  const [contactStatus, setContactStatus] = useState({ type: "", text: "" });
+  const [contactStatus, setContactStatus] = useState({ type: "", key: "" });
   const [contactSubmitting, setContactSubmitting] = useState(false);
   const [cvLocale, setCvLocale] = useState(null);
   const [adminNotice, setAdminNotice] = useState("");
@@ -443,25 +443,22 @@ export default function App() {
     const message = contactForm.message.trim();
 
     if (!name || !email || !message) {
-      setContactStatus({ type: "error", text: "Lütfen tüm zorunlu alanları doldur." });
+      setContactStatus({ type: "error", key: "required" });
       return;
     }
 
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-      setContactStatus({ type: "error", text: "Geçerli bir e-posta adresi yaz." });
+      setContactStatus({ type: "error", key: "email" });
       return;
     }
 
     if (!isFirebaseConfigured()) {
-      setContactStatus({
-        type: "error",
-        text: "Mesaj servisi yapılandırılmamış. Daha sonra tekrar dene.",
-      });
+      setContactStatus({ type: "error", key: "notConfigured" });
       return;
     }
 
     setContactSubmitting(true);
-    setContactStatus({ type: "", text: "" });
+    setContactStatus({ type: "", key: "" });
 
     const submitWithTimeout = Promise.race([
       addMessage({ name, email, subject, message }),
@@ -477,21 +474,21 @@ export default function App() {
     try {
       await submitWithTimeout;
       setContactForm({ name: "", email: "", subject: "", message: "" });
-      setContactStatus({ type: "success", text: "Mesajın başarıyla gönderildi." });
-      setTimeout(() => setContactStatus({ type: "", text: "" }), 4000);
+      setContactStatus({ type: "success", key: "success" });
+      setTimeout(() => setContactStatus({ type: "", key: "" }), 6000);
     } catch (error) {
       console.error("Iletisim formu hatasi:", error);
 
-      let text = "Mesaj gönderilemedi. Lütfen tekrar dene.";
+      let key = "generic";
       if (error.code === "permission-denied") {
-        text = "Yetki hatası. Firestore mesaj kuralları kontrol edilmeli.";
+        key = "permission";
       } else if (error.code === "unavailable" || error.code === "timeout") {
-        text = "Bağlantı sorunu. İnterneti kontrol edip tekrar dene.";
+        key = "network";
       } else if (error.code === "firebase/not-configured") {
-        text = "Site yapilandirmasi eksik. Daha sonra tekrar dene.";
+        key = "notConfigured";
       }
 
-      setContactStatus({ type: "error", text });
+      setContactStatus({ type: "error", key });
     } finally {
       setContactSubmitting(false);
     }

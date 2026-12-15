@@ -74,6 +74,38 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Renk paleti: açık ve koyu tema. Değerler RGB üçlüsü (Tailwind şeffaflık için). */
+:root {
+  color-scheme: light;
+  --c-paper: 246 244 238;
+  --c-surface: 255 255 255;
+  --c-ink: 20 33 28;
+  --c-muted: 71 85 77;
+  --c-line: 216 211 197;
+  --c-edge: 125 133 124;
+  --c-accent: 11 93 73;
+  --c-soft: 225 238 232;
+  --c-onaccent: 255 255 255;
+  --c-warm: 168 67 26;
+  --c-danger: 153 27 27;
+  --c-danger-soft: 253 236 234;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --c-paper: 14 24 21;
+  --c-surface: 21 36 31;
+  --c-ink: 232 240 236;
+  --c-muted: 166 182 174;
+  --c-line: 40 57 47;
+  --c-edge: 102 121 111;
+  --c-accent: 92 201 167;
+  --c-soft: 27 58 49;
+  --c-onaccent: 8 19 15;
+  --c-warm: 240 164 124;
+  --c-danger: 255 176 168;
+  --c-danger-soft: 69 28 26;
+}
+
 html,
 body,
 #root {
@@ -87,12 +119,14 @@ html {
 
 body {
   margin: 0;
+  background: rgb(var(--c-paper));
+  color: rgb(var(--c-ink));
   font-family: "Lato", "Helvetica Neue", Arial, sans-serif;
   font-variant-numeric: lining-nums;
 }
 
 :focus-visible {
-  outline: 2px solid #2f4a3b;
+  outline: 3px solid rgb(var(--c-accent));
   outline-offset: 2px;
 }
 

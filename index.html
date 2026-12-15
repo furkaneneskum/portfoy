@@ -6,10 +6,12 @@
     <title>Furkan Enes Kum | Yazılım Mühendisliği Öğrencisi</title>
     <meta
       name="description"
-      content="Furkan Enes Kum — Yakın Doğu Üniversitesi Yazılım Mühendisliği 3. sınıf öğrencisi. Projeler, CV ve iletişim bilgileri."
+      content="Furkan Enes Kum — Yakın Doğu Üniversitesi Yazılım Mühendisliği 3. sınıf öğrencisi. Projeler, CV ve iletişim bilgileri. Software Engineering student: projects, CV and contact."
     />
     <meta name="author" content="Furkan Enes Kum" />
-    <meta name="theme-color" content="#FAF8F3" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#F6F4EE" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0E1815" media="(prefers-color-scheme: dark)" />
     <link rel="canonical" href="https://furkaneneskum.github.io/portfoy/" />
     <link rel="icon" type="image/svg+xml" href="/portfoy/favicon.svg" />
     <link rel="apple-touch-icon" href="/portfoy/favicon.svg" />
@@ -19,49 +21,90 @@
     <meta property="og:title" content="Furkan Enes Kum | Yazılım Mühendisliği Portföyü" />
     <meta
       property="og:description"
-      content="Yakın Doğu Üniversitesi Yazılım Mühendisliği öğrencisi. Projeler, CV ve iletişim."
+      content="Yakın Doğu Üniversitesi Yazılım Mühendisliği öğrencisi. Projeler, CV ve iletişim. / Software Engineering student: projects, CV and contact."
     />
-    <meta
-      property="og:image"
-      content="https://furkaneneskum.github.io/portfoy/og-image.jpg"
-    />
+    <meta property="og:image" content="https://furkaneneskum.github.io/portfoy/og-image.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="Furkan Enes Kum, Yazılım Mühendisliği öğrencisi" />
     <meta property="og:locale" content="tr_TR" />
+    <meta property="og:locale:alternate" content="en_US" />
 
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Furkan Enes Kum | Portföy" />
-    <meta
-      name="twitter:description"
-      content="Yazılım mühendisliği öğrencisi — projeler, CV, iletişim."
-    />
-    <meta
-      name="twitter:image"
-      content="https://furkaneneskum.github.io/portfoy/og-image.jpg"
-    />
+    <meta name="twitter:description" content="Yazılım mühendisliği öğrencisi — projeler, CV, iletişim." />
+    <meta name="twitter:image" content="https://furkaneneskum.github.io/portfoy/og-image.jpg" />
 
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Furkan Enes Kum",
-        "url": "https://furkaneneskum.github.io/portfoy/",
-        "jobTitle": "Software Engineering Student",
-        "alumniOf": {
-          "@type": "CollegeOrUniversity",
-          "name": "Near East University"
-        },
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Lefkoşa",
-          "addressCountry": "CY"
-        }
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://furkaneneskum.github.io/portfoy/#website",
+            "url": "https://furkaneneskum.github.io/portfoy/",
+            "name": "Furkan Enes Kum",
+            "inLanguage": ["tr", "en"],
+            "publisher": { "@id": "https://furkaneneskum.github.io/portfoy/#person" }
+          },
+          {
+            "@type": "ProfilePage",
+            "@id": "https://furkaneneskum.github.io/portfoy/#profile",
+            "url": "https://furkaneneskum.github.io/portfoy/",
+            "name": "Furkan Enes Kum | Portfolio",
+            "isPartOf": { "@id": "https://furkaneneskum.github.io/portfoy/#website" },
+            "mainEntity": { "@id": "https://furkaneneskum.github.io/portfoy/#person" }
+          },
+          {
+            "@type": "Person",
+            "@id": "https://furkaneneskum.github.io/portfoy/#person",
+            "name": "Furkan Enes Kum",
+            "url": "https://furkaneneskum.github.io/portfoy/",
+            "image": "https://furkaneneskum.github.io/portfoy/og-image.jpg",
+            "email": "mailto:kumfurkanenes1@gmail.com",
+            "jobTitle": "Software Engineering Student",
+            "description": "Third-year Software Engineering student at Near East University, studying in English. Interested in software development internships.",
+            "knowsLanguage": ["tr", "en"],
+            "knowsAbout": ["Python", "JavaScript", "FastAPI", "React", "SQLite", "REST API"],
+            "alumniOf": { "@type": "CollegeOrUniversity", "name": "Near East University" },
+            "address": { "@type": "PostalAddress", "addressLocality": "Lefkoşa", "addressCountry": "CY" },
+            "sameAs": ["https://github.com/furkaneneskum", "https://www.linkedin.com/in/furkan-enes-kum-b58459260/"]
+          }
+        ]
       }
     </script>
+
+    <!-- Tema ve dil, sayfa çizilmeden önce uygulanır (yanıp sönmeyi önler). -->
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("theme");
+          if (t !== "light" && t !== "dark") t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+          document.documentElement.setAttribute("data-theme", t);
+          var q = new URLSearchParams(location.search).get("lang");
+          var l = q === "en" || q === "tr" ? q : localStorage.getItem("lang");
+          if (l !== "en" && l !== "tr") l = (navigator.language || "tr").toLowerCase().indexOf("tr") === 0 ? "tr" : "en";
+          document.documentElement.lang = l;
+        } catch (e) {}
+      })();
+    </script>
   </head>
-  <body class="bg-paper">
-    <div id="root"></div>
+  <body>
+    <div id="root">
+      <!-- JavaScript açılmadan önce / kapalıyken görünen temel içerik -->
+      <main style="max-width:40rem;margin:0 auto;padding:2rem 1.25rem;font-family:Lato,Arial,sans-serif;line-height:1.6">
+        <h1>Furkan Enes Kum</h1>
+        <p>Yazılım Mühendisliği öğrencisi · Software Engineering student — Yakın Doğu Üniversitesi / Near East University, Lefkoşa</p>
+        <ul>
+          <li><a href="mailto:kumfurkanenes1@gmail.com">kumfurkanenes1@gmail.com</a></li>
+          <li><a href="https://github.com/furkaneneskum">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/furkan-enes-kum-b58459260/">LinkedIn</a></li>
+          <li><a href="/portfoy/cv/Furkan-Enes-Kum-CV-Turkce.pdf">CV (Türkçe)</a></li>
+          <li><a href="/portfoy/cv/Furkan-Enes-Kum-CV-English.pdf">CV (English)</a></li>
+        </ul>
+        <noscript><p>Bu sayfanın tamamı için JavaScript gerekir. / Please enable JavaScript to see the full page.</p></noscript>
+      </main>
+    </div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

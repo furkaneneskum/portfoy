@@ -4,11 +4,16 @@ export default {
   theme: {
     extend: {
       colors: {
-        paper: "#FAF8F3",
-        ink: "#1F1B16",
-        muted: "#5F574E",
-        line: "#DDD5C8",
-        accent: { DEFAULT: "#2F4A3B", soft: "#E8EEE9" },
+        paper: "rgb(var(--c-paper) / <alpha-value>)",
+        surface: "rgb(var(--c-surface) / <alpha-value>)",
+        ink: "rgb(var(--c-ink) / <alpha-value>)",
+        muted: "rgb(var(--c-muted) / <alpha-value>)",
+        line: "rgb(var(--c-line) / <alpha-value>)",
+        edge: "rgb(var(--c-edge) / <alpha-value>)",
+        warm: "rgb(var(--c-warm) / <alpha-value>)",
+        onaccent: "rgb(var(--c-onaccent) / <alpha-value>)",
+        accent: { DEFAULT: "rgb(var(--c-accent) / <alpha-value>)", soft: "rgb(var(--c-soft) / <alpha-value>)" },
+        danger: { DEFAULT: "rgb(var(--c-danger) / <alpha-value>)", soft: "rgb(var(--c-danger-soft) / <alpha-value>)" },
       },
       fontFamily: {
         display: ['"Lato"', '"Helvetica Neue"', "Arial", "sans-serif"],
