@@ -9,9 +9,9 @@ export const SITE_PROFILE = {
     "Yazılım geliştirmeyi öğrenmeye ve projeler üzerinde çalışarak kendimi geliştirmeye devam ediyorum.",
   about: [
     "Yakın Doğu Üniversitesi'nde İngilizce Yazılım Mühendisliği 3. sınıf öğrencisiyim.",
-    "Okulda ve kendi çalışmalarımda web, masaüstü ve Python projeleri üzerinde çalışarak farklı alanlarda deneyim kazanmaya çalışıyorum.",
-    "Şu anda programlama temellerimi, veritabanlarını ve yazılım geliştirme süreçlerini daha iyi öğrenmeye odaklanıyorum. Kod yazarken yalnızca çalışmasına değil, nasıl ve neden çalıştığını anlamaya da önem veriyorum.",
-    "Staj ve yeni öğrenme fırsatlarına açığım.",
+    "Python ve JavaScript ile programlama yapıyor, kişisel projelerimde FastAPI, React ve Electron kullanıyorum.",
+    "Projelerde yalnızca kod yazmaya değil; veri modelini, API yapısını ve uygulamanın parçalarının nasıl birlikte çalıştığını anlamaya önem veriyorum.",
+    "Öğrendiklerimi gerçek projelerde uygulamak için yazılım geliştirme alanında staj fırsatı arıyorum.",
   ],
   location: "Lefkoşa, Kıbrıs",
   education: "Yakın Doğu Üniversitesi — Yazılım Mühendisliği (İngilizce) · Lisans, 2023–2028 · 3. sınıf",
@@ -43,7 +43,7 @@ export const SITE_PROJECTS = [
     id: "hotel-management-system",
     title: "ATA LİFE Guest House – Otel Yönetim Sistemi",
     description:
-      "Bir pansiyon için hazırladığım masaüstü otel yönetim uygulaması. Rezervasyon, oda takibi, ödeme ve raporlama gibi günlük işleri tek bir yerde toplamayı amaçlıyor.",
+      "Bir pansiyon için geliştirdiğim, Windows'ta çalışan masaüstü otel yönetim uygulaması. Rezervasyon, oda durumu, takvim, fiyatlandırma, ödeme takibi ve raporlama tek bir uygulamada toplanıyor; çakışan rezervasyonlar ve oda kapasitesini aşan kayıtlar engelleniyor.",
     tech: ["JavaScript", "Electron.js", "HTML", "CSS"],
     link: "https://github.com/furkaneneskum/hotel-management-system",
     demo: "",
@@ -56,25 +56,6 @@ export const SITE_PROJECTS = [
       "https://raw.githubusercontent.com/furkaneneskum/hotel-management-system/HEAD/docs/screenshots/odalar.png",
       "https://raw.githubusercontent.com/furkaneneskum/hotel-management-system/HEAD/docs/screenshots/takvim.png",
       "https://raw.githubusercontent.com/furkaneneskum/hotel-management-system/HEAD/docs/screenshots/raporlar.png",
-    ],
-  },
-  {
-    id: "python-pathfinder",
-    title: "Python Pathfinder – Oyunlaştırılmış Python Öğrenme Platformu",
-    description:
-      "Python'u sıfırdan, adım adım ve yazarak öğrenmek için hazırladığım web sitesi. 20 ders, kısa testler ve bölüm görevleri var; örnekler tarayıcıda çalışıyor, kurulum gerekmiyor. İlerleme XP ve günlük seriyle takip ediliyor.",
-    tech: ["Python", "JavaScript", "Pyodide", "HTML", "CSS"],
-    link: "https://github.com/furkaneneskum/python-pathfinder",
-    demo: "https://furkaneneskum.github.io/python-pathfinder/",
-    imageUrl:
-      "https://raw.githubusercontent.com/furkaneneskum/python-pathfinder/HEAD/assets/screenshots/01-giris.png",
-    images: [
-      "https://raw.githubusercontent.com/furkaneneskum/python-pathfinder/HEAD/assets/screenshots/01-giris.png",
-      "https://raw.githubusercontent.com/furkaneneskum/python-pathfinder/HEAD/assets/screenshots/02-ana-sayfa.png",
-      "https://raw.githubusercontent.com/furkaneneskum/python-pathfinder/HEAD/assets/screenshots/03-ders.png",
-      "https://raw.githubusercontent.com/furkaneneskum/python-pathfinder/HEAD/assets/screenshots/05-test.png",
-      "https://raw.githubusercontent.com/furkaneneskum/python-pathfinder/HEAD/assets/screenshots/06-editor.png",
-      "https://raw.githubusercontent.com/furkaneneskum/python-pathfinder/HEAD/assets/screenshots/08-mobil.png",
     ],
   },
   {
@@ -93,25 +74,6 @@ export const SITE_PROJECTS = [
       "https://raw.githubusercontent.com/furkaneneskum/kafe-qr-menu/HEAD/docs/screenshots/musteri-sepet.png",
       "https://raw.githubusercontent.com/furkaneneskum/kafe-qr-menu/HEAD/docs/screenshots/panel-siparisler.png",
       "https://raw.githubusercontent.com/furkaneneskum/kafe-qr-menu/HEAD/docs/screenshots/panel-rapor.png",
-    ],
-  },
-  {
-    id: "borsa-kulubu",
-    title: "Virtual Stock Club",
-    description:
-      "Arkadaş gruplarının sanal parayla yarıştığı bir borsa simülasyonu geliştirdim. Kulüp kurma, davet koduyla katılma, hisse alıp satma, sıralama ve fiyat grafikleri var. FastAPI ve SQLite ile API ve veritabanı tasarımı, parola ve oturum güvenliği ve uçtan uca tarayıcı testleri üzerinde çalıştım. Arayüz kütüphanesiz JavaScript ve SVG grafiklerle hazırlandı; telefonda ve bilgisayarda kullanılabiliyor. Canlı demoda kayıt gerekmez; site uyku modundaysa ilk açılış yaklaşık bir dakika sürebilir.",
-    tech: ["Python", "FastAPI", "SQLite", "JavaScript"],
-    link: "https://github.com/furkaneneskum/borsa-kulubu",
-    demo: "https://borsa-kulubu.onrender.com",
-    imageUrl:
-      "https://raw.githubusercontent.com/furkaneneskum/borsa-kulubu/HEAD/docs/screenshots/masaustu-portfoy.png",
-    images: [
-      "https://raw.githubusercontent.com/furkaneneskum/borsa-kulubu/HEAD/docs/screenshots/masaustu-portfoy.png",
-      "https://raw.githubusercontent.com/furkaneneskum/borsa-kulubu/HEAD/docs/screenshots/2-portfoy.png",
-      "https://raw.githubusercontent.com/furkaneneskum/borsa-kulubu/HEAD/docs/screenshots/5-siralama.png",
-      "https://raw.githubusercontent.com/furkaneneskum/borsa-kulubu/HEAD/docs/screenshots/4-hisse.png",
-      "https://raw.githubusercontent.com/furkaneneskum/borsa-kulubu/HEAD/docs/screenshots/3-piyasa.png",
-      "https://raw.githubusercontent.com/furkaneneskum/borsa-kulubu/HEAD/docs/screenshots/6-gecmis.png",
     ],
   },
   {
@@ -134,13 +96,52 @@ export const SITE_PROJECTS = [
     ],
   },
   {
+    id: "borsa-kulubu",
+    title: "Virtual Stock Club",
+    description:
+      "Arkadaş gruplarının sanal parayla yarıştığı bir borsa simülasyonu geliştirdim. Kulüp kurma, davet koduyla katılma, hisse alıp satma, sıralama ve fiyat grafikleri var. FastAPI ve SQLite ile API ve veritabanı tasarımı, parola ve oturum güvenliği ve uçtan uca tarayıcı testleri üzerinde çalıştım. Arayüz kütüphanesiz JavaScript ve SVG grafiklerle hazırlandı; telefonda ve bilgisayarda kullanılabiliyor. Canlı demoda kayıt gerekmez; site uyku modundaysa ilk açılış yaklaşık bir dakika sürebilir.",
+    tech: ["Python", "FastAPI", "SQLite", "JavaScript"],
+    link: "https://github.com/furkaneneskum/borsa-kulubu",
+    demo: "https://borsa-kulubu.onrender.com",
+    imageUrl:
+      "https://raw.githubusercontent.com/furkaneneskum/borsa-kulubu/HEAD/docs/screenshots/masaustu-portfoy.png",
+    images: [
+      "https://raw.githubusercontent.com/furkaneneskum/borsa-kulubu/HEAD/docs/screenshots/masaustu-portfoy.png",
+      "https://raw.githubusercontent.com/furkaneneskum/borsa-kulubu/HEAD/docs/screenshots/2-portfoy.png",
+      "https://raw.githubusercontent.com/furkaneneskum/borsa-kulubu/HEAD/docs/screenshots/5-siralama.png",
+      "https://raw.githubusercontent.com/furkaneneskum/borsa-kulubu/HEAD/docs/screenshots/4-hisse.png",
+      "https://raw.githubusercontent.com/furkaneneskum/borsa-kulubu/HEAD/docs/screenshots/3-piyasa.png",
+      "https://raw.githubusercontent.com/furkaneneskum/borsa-kulubu/HEAD/docs/screenshots/6-gecmis.png",
+    ],
+  },
+  {
+    id: "python-pathfinder",
+    title: "Python Pathfinder – Oyunlaştırılmış Python Öğrenme Platformu",
+    description:
+      "Python'u sıfırdan, adım adım ve yazarak öğrenmek için hazırladığım web sitesi. 20 ders, kısa testler ve bölüm görevleri var; örnekler tarayıcıda çalışıyor, kurulum gerekmiyor. İlerleme XP ve günlük seriyle takip ediliyor.",
+    tech: ["Python", "JavaScript", "Pyodide", "HTML", "CSS"],
+    link: "https://github.com/furkaneneskum/python-pathfinder",
+    demo: "https://furkaneneskum.github.io/python-pathfinder/",
+    imageUrl:
+      "https://raw.githubusercontent.com/furkaneneskum/python-pathfinder/HEAD/assets/screenshots/01-giris.png",
+    images: [
+      "https://raw.githubusercontent.com/furkaneneskum/python-pathfinder/HEAD/assets/screenshots/01-giris.png",
+      "https://raw.githubusercontent.com/furkaneneskum/python-pathfinder/HEAD/assets/screenshots/02-ana-sayfa.png",
+      "https://raw.githubusercontent.com/furkaneneskum/python-pathfinder/HEAD/assets/screenshots/03-ders.png",
+      "https://raw.githubusercontent.com/furkaneneskum/python-pathfinder/HEAD/assets/screenshots/05-test.png",
+      "https://raw.githubusercontent.com/furkaneneskum/python-pathfinder/HEAD/assets/screenshots/06-editor.png",
+      "https://raw.githubusercontent.com/furkaneneskum/python-pathfinder/HEAD/assets/screenshots/08-mobil.png",
+    ],
+  },
+  {
     id: "portfoy",
     title: "Kişisel Portföy Sitesi",
     description:
-      "Projelerimi, dijital CV'mi ve iletişim bilgilerimi bir araya getiren kişisel web sitem. Türkçe ve İngilizce CV seçeneği bulunuyor.",
-    tech: ["React.js", "Vite", "Tailwind CSS", "Firebase"],
+      "Projelerimi, dijital CV'mi ve iletişim bilgilerimi bir araya getiren kişisel web sitem. Her proje kartında ekran görüntüleri, canlı demo ve kaynak kod bağlantıları var; Türkçe ve İngilizce CV seçeneği bulunuyor.",
+    tech: ["React", "Vite", "Tailwind CSS", "Firebase"],
     link: "https://github.com/furkaneneskum/portfoy",
     demo: "https://furkaneneskum.github.io/portfoy/",
-    imageUrl: "",
+    imageUrl: "https://raw.githubusercontent.com/furkaneneskum/portfoy/HEAD/docs/screenshots/ana-sayfa.jpg",
+    images: ["https://raw.githubusercontent.com/furkaneneskum/portfoy/HEAD/docs/screenshots/ana-sayfa.jpg", "https://raw.githubusercontent.com/furkaneneskum/portfoy/HEAD/docs/screenshots/projeler.jpg"],
   },
 ];

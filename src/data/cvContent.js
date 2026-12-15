@@ -17,25 +17,25 @@ export const CV_LOCALES = {
       goal: "Hedef",
     },
     programmingSkills: [
-      { name: "Python", level: "İleri", percent: 85 },
-      { name: "JavaScript", level: "Orta-İleri", percent: 75 },
+      { name: "Python", level: "Orta", percent: 70 },
+      { name: "JavaScript", level: "Orta", percent: 65 },
       { name: "HTML / CSS", level: "Orta", percent: 70 },
     ],
     languageSkills: [
       { name: "Türkçe", level: "Ana Dil", percent: 100 },
-      { name: "İngilizce", level: "İleri", percent: 85 },
+      { name: "İngilizce", level: "Orta (B1)", percent: 55 },
     ],
     aboutText:
-      "Yakın Doğu Üniversitesi'nde %100 İngilizce Yazılım Mühendisliği eğitimine 2023 yılında başladım; 1 yıllık İngilizce hazırlık programını tamamladım ve şu anda 3. sınıftayım. Okulda ve kendi çalışmalarımda web, masaüstü ve Python projeleri üzerinde çalışarak deneyim kazanıyorum. Öğrenmeye açık, takım çalışmasına yatkın ve problem çözmeyi seven bir öğrenciyim.",
+      "Yakın Doğu Üniversitesi'nde İngilizce Yazılım Mühendisliği 3. sınıf öğrencisiyim. Python ve JavaScript ile programlama yapıyor, kişisel projelerimde FastAPI, React ve Electron kullanıyorum. Projelerde yalnızca kod yazmaya değil; veri modelini, API yapısını ve uygulamanın parçalarının nasıl birlikte çalıştığını anlamaya önem veriyorum.",
     education: {
       university: "Yakın Doğu Üniversitesi (Near East University)",
       degree: "Yazılım Mühendisliği (İngilizce)",
-      period: "2023 — Devam",
+      period: "2023 — 2028 (Beklenen)",
       detail:
         "1 yıl İngilizce hazırlık programı tamamlandı. Şu anda 3. sınıf öğrencisi.",
     },
     goalText:
-      "Programlama temellerimi, veritabanı bilgimi ve yazılım geliştirme süreçlerini geliştirmeye devam ediyorum. Gerçek projelerde deneyim kazanabileceğim staj fırsatlarına açığım.",
+      "Öğrendiklerimi gerçek projelerde uygulamak için yazılım geliştirme alanında staj fırsatı arıyorum.",
   },
   en: {
     modalTitle: "Digital CV",
@@ -55,25 +55,25 @@ export const CV_LOCALES = {
       goal: "Objective",
     },
     programmingSkills: [
-      { name: "Python", level: "Advanced", percent: 85 },
-      { name: "JavaScript", level: "Intermediate-Advanced", percent: 75 },
+      { name: "Python", level: "Intermediate", percent: 70 },
+      { name: "JavaScript", level: "Intermediate", percent: 65 },
       { name: "HTML / CSS", level: "Intermediate", percent: 70 },
     ],
     languageSkills: [
       { name: "Turkish", level: "Native", percent: 100 },
-      { name: "English", level: "Advanced", percent: 85 },
+      { name: "English", level: "Intermediate (B1)", percent: 55 },
     ],
     aboutText:
-      "I began my 100% English Software Engineering program at Near East University in 2023, completed a one-year English preparatory program, and I am currently in my third year. I gain experience by working on web, desktop, and Python projects both at school and on my own. I am an eager learner who enjoys teamwork and problem solving.",
+      "I'm a third-year Software Engineering student at Near East University, studying in English. I program in Python and JavaScript and use FastAPI, React and Electron in my personal projects. In projects, I care not only about writing code but also about understanding the data model, the API structure and how the parts of an application work together.",
     education: {
       university: "Near East University",
       degree: "Software Engineering (English)",
-      period: "2023 — Present",
+      period: "2023 — 2028 (Expected)",
       detail:
         "One-year English preparatory program completed. Currently a third-year student.",
     },
     goalText:
-      "I continue to strengthen my programming fundamentals, database knowledge, and understanding of the software development process. I am open to internship opportunities where I can gain experience on real projects.",
+      "I'm looking for a software development internship where I can apply what I have learned to real projects.",
   },
 };
 
@@ -84,6 +84,7 @@ export const CV_TOOLS = [
   "Electron.js",
   "Firebase",
   "Git",
-  "GitHub Actions",
+  "pytest",
+  "Render",
   "Tailwind CSS",
 ];
