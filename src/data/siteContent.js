@@ -92,7 +92,6 @@ export const SITE_PROJECTS = [
       "https://raw.githubusercontent.com/furkaneneskum/kafe-qr-menu/HEAD/docs/screenshots/musteri-menu-yiyecek-tatli.png",
       "https://raw.githubusercontent.com/furkaneneskum/kafe-qr-menu/HEAD/docs/screenshots/musteri-sepet.png",
       "https://raw.githubusercontent.com/furkaneneskum/kafe-qr-menu/HEAD/docs/screenshots/panel-siparisler.png",
-      "https://raw.githubusercontent.com/furkaneneskum/kafe-qr-menu/HEAD/docs/screenshots/panel-menu.png",
       "https://raw.githubusercontent.com/furkaneneskum/kafe-qr-menu/HEAD/docs/screenshots/panel-rapor.png",
     ],
   },
