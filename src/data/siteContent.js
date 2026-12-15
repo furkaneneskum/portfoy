@@ -10,7 +10,7 @@ export const SITE_PROFILE = {
   about: [
     "Yakın Doğu Üniversitesi'nde İngilizce Yazılım Mühendisliği 3. sınıf öğrencisiyim.",
     "Okulda ve kendi çalışmalarımda web, masaüstü ve Python projeleri üzerinde çalışarak farklı alanlarda deneyim kazanmaya çalışıyorum.",
-    "Şu anda programlama temellerimi, veritabanlarını ve yazılım geliştirme süreçlerini daha iyi öğrenmeye odaklanıyorum. Kendime koyduğum kural basit: Anlatamadığım kodu öğrenmiş saymam.",
+    "Şu anda programlama temellerimi, veritabanlarını ve yazılım geliştirme süreçlerini daha iyi öğrenmeye odaklanıyorum. Kod yazarken yalnızca çalışmasına değil, nasıl ve neden çalıştığını anlamaya da önem veriyorum.",
     "Staj ve yeni öğrenme fırsatlarına açığım.",
   ],
   location: "Lefkoşa, Kıbrıs",
