@@ -4,26 +4,31 @@ export default {
   theme: {
     extend: {
       colors: {
-        paper: "#F7F7F4",
-        ink: "#15171C",
-        muted: "#5B616E",
-        line: "#E5E3DD",
-        accent: { DEFAULT: "#2F5BD8", soft: "#E8EEFC" },
-        luxury: {
-          gold: "#C9A227",
-          "gold-light": "#E8D48B",
-          navy: "#0B1220",
-        },
+        paper: "#FAF8F3",
+        ink: "#1F1B16",
+        muted: "#5F574E",
+        line: "#DDD5C8",
+        accent: { DEFAULT: "#2F4A3B", soft: "#E8EEE9" },
       },
       fontFamily: {
-        display: ['"Playfair Display"', "Georgia", "serif"],
-        sans: ['"Inter"', "system-ui", "sans-serif"],
-        heading: ['"Manrope"', '"Inter"', "system-ui", "sans-serif"],
+        display: ['"Lato"', '"Helvetica Neue"', "Arial", "sans-serif"],
+        sans: ['"Lato"', '"Helvetica Neue"', "Arial", "sans-serif"],
+        heading: ['"Lato"', '"Helvetica Neue"', "Arial", "sans-serif"],
+      },
+      // Köşeler her yerde az yuvarlak: daha sade ve düzgün görünüm.
+      borderRadius: {
+        sm: "2px",
+        DEFAULT: "3px",
+        md: "3px",
+        lg: "3px",
+        xl: "4px",
+        "2xl": "4px",
+        "3xl": "4px",
       },
       boxShadow: {
-        gold: "0 0 40px rgba(201, 162, 39, 0.15)",
-        soft: "0 8px 20px -8px rgba(21, 23, 28, 0.35)",
-        card: "0 24px 48px -24px rgba(21, 23, 28, 0.25)",
+        soft: "none",
+        card: "none",
+        gold: "none",
       },
     },
   },
