@@ -10,8 +10,9 @@ Projelerimi, dijital CV'mi ve iletişim bilgilerimi bir araya getiren kişisel w
 
 - Hakkımda, yetenekler, eğitim ve iletişim bölümleri
 - Proje kartları: her projede ekran görüntüsü galerisi, canlı demo ve kaynak kod bağlantıları
-- Türkçe ve İngilizce dijital CV; tarayıcıdan PDF olarak yazdırılabiliyor
-- Telefonda ve bilgisayarda kullanılabilen tek sayfalık tasarım
+- Türkçe ve İngilizce site, açık ve koyu tema
+- Türkçe ve İngilizce CV (PDF), kişi kartı (.vcf) ve e-postayı kopyalama düğmesi
+- Telefonda ve bilgisayarda kullanılabilen tek sayfalık, klavye ve ekran okuyucuya uygun tasarım
 
 ![Projeler bölümü](docs/screenshots/projeler.jpg)
 
