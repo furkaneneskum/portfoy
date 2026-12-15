@@ -18,15 +18,18 @@ import {
   X,
 } from "lucide-react";
 import { normalizeExternalUrl, resolveAboutImageUrl, resolveImageUrl, resolveProfileImageUrl } from "../utils/url";
-import { SITE_EDUCATION, SITE_PROFILE, SITE_PROJECTS, SITE_SKILLS } from "../data/siteContent";
+import { SITE_CV, SITE_EDUCATION, SITE_PROFILE, SITE_PROJECTS, SITE_SKILLS } from "../data/siteContent";
 
 const NAV_LINKS = [
   { href: "#hakkimda", label: "Hakkımda" },
   { href: "#yetenekler", label: "Yetenekler" },
   { href: "#projeler", label: "Projeler" },
+  { href: "#cv", label: "CV" },
   { href: "#egitim", label: "Eğitim" },
   { href: "#iletisim", label: "İletişim" },
 ];
+
+const cvUrl = (file) => `${import.meta.env.BASE_URL}${file}`;
 
 const SKILL_ICONS = { code: Code2, layers: Layers3, tools: Wrench };
 
@@ -42,7 +45,7 @@ function SectionHeading({ eyebrow, title, description, id }) {
   );
 }
 
-function Header({ name, onOpenCv }) {
+function Header({ name }) {
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
 
@@ -84,14 +87,10 @@ function Header({ name, onOpenCv }) {
               {link.label}
             </a>
           ))}
-          <button
-            type="button"
-            onClick={() => onOpenCv("tr")}
-            className="ml-3 inline-flex items-center gap-2 rounded-lg bg-ink px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-accent"
-          >
+          <a href="#cv" className="ml-3 inline-flex items-center gap-2 rounded-lg bg-ink px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-accent">
             <FileText size={15} />
             CV
-          </button>
+          </a>
         </nav>
 
         <button
@@ -118,26 +117,12 @@ function Header({ name, onOpenCv }) {
             </a>
           ))}
           <div className="mt-3 grid grid-cols-2 gap-3">
-            <button
-              type="button"
-              onClick={() => {
-                setOpen(false);
-                onOpenCv("tr");
-              }}
-              className="rounded-lg bg-ink px-4 py-3 text-sm font-semibold text-white"
-            >
+            <a href={cvUrl(SITE_CV[0].file)} target="_blank" rel="noreferrer" onClick={() => setOpen(false)} className="rounded-lg bg-ink px-4 py-3 text-sm font-semibold text-white text-center">
               CV (Türkçe)
-            </button>
-            <button
-              type="button"
-              onClick={() => {
-                setOpen(false);
-                onOpenCv("en");
-              }}
-              className="rounded-lg border border-line bg-white px-4 py-3 text-sm font-semibold text-ink"
-            >
+            </a>
+            <a href={cvUrl(SITE_CV[1].file)} target="_blank" rel="noreferrer" onClick={() => setOpen(false)} className="rounded-lg border border-line bg-white px-4 py-3 text-sm font-semibold text-ink text-center">
               CV (English)
-            </button>
+            </a>
           </div>
         </nav>
       )}
@@ -172,7 +157,7 @@ function SocialLinks({ profile, className = "" }) {
   );
 }
 
-function Hero({ profile, onOpenCv }) {
+function Hero({ profile }) {
   return (
     <section id="top" className="relative pt-10 sm:pt-16 lg:pt-20" aria-labelledby="hero-heading">
       <div className="grid items-center gap-12 lg:grid-cols-[1.15fr_0.85fr]">
@@ -214,21 +199,13 @@ function Hero({ profile, onOpenCv }) {
               Projelerimi Gör
               <ArrowRight size={16} className="transition-transform group-hover:translate-x-1" />
             </a>
-            <button
-              type="button"
-              onClick={() => onOpenCv("tr")}
-              className="inline-flex items-center gap-2 rounded-xl border border-line bg-white px-6 py-3.5 text-sm font-semibold text-ink transition-all hover:-translate-y-0.5 hover:border-ink"
-            >
+            <a href={cvUrl(SITE_CV[0].file)} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-xl border border-line bg-white px-6 py-3.5 text-sm font-semibold text-ink transition-all hover:-translate-y-0.5 hover:border-ink">
               <FileText size={16} />
               CV Görüntüle
-            </button>
-            <button
-              type="button"
-              onClick={() => onOpenCv("en")}
-              className="px-2 py-3.5 text-sm font-semibold text-muted underline-offset-4 hover:text-ink hover:underline"
-            >
+            </a>
+            <a href={cvUrl(SITE_CV[1].file)} target="_blank" rel="noreferrer" className="px-2 py-3.5 text-sm font-semibold text-muted underline-offset-4 hover:text-ink hover:underline">
               English CV
-            </button>
+            </a>
           </div>
 
           <SocialLinks profile={profile} className="mt-8" />
@@ -460,6 +437,47 @@ function Projects() {
   );
 }
 
+function CvSection() {
+  return (
+    <section id="cv" className="scroll-mt-20 py-24" aria-labelledby="cv-heading">
+      <SectionHeading id="cv-heading" eyebrow="CV" title="Özgeçmişim" description="CV'mi PDF olarak açabilir veya indirebilirsin." />
+      <div className="grid gap-6 md:grid-cols-2">
+        {SITE_CV.map((cv) => (
+          <article key={cv.lang} className="flex flex-col rounded-2xl border border-line bg-white p-6">
+            <div className="flex items-center gap-3">
+              <span className="flex h-10 w-10 items-center justify-center rounded-lg bg-ink text-white">
+                <FileText size={18} />
+              </span>
+              <h3 className="font-heading text-lg font-bold text-ink">{cv.label}</h3>
+            </div>
+            <p lang={cv.lang === "English" ? "en" : "tr"} className="mt-4 flex-1 text-sm leading-relaxed text-muted">
+              {cv.summary}
+            </p>
+            <div className="mt-6 flex flex-wrap gap-3">
+              <a
+                href={cvUrl(cv.file)}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-2 rounded-lg bg-ink px-4 py-2.5 text-sm font-semibold text-white hover:bg-accent"
+              >
+                Görüntüle
+                <ArrowUpRight size={15} />
+              </a>
+              <a
+                href={cvUrl(cv.file)}
+                download
+                className="inline-flex items-center gap-2 rounded-lg border border-line px-4 py-2.5 text-sm font-semibold text-ink hover:border-ink"
+              >
+                PDF İndir
+              </a>
+            </div>
+          </article>
+        ))}
+      </div>
+    </section>
+  );
+}
+
 function Education() {
   return (
     <section id="egitim" className="scroll-mt-20 py-24" aria-labelledby="education-heading">
@@ -634,7 +652,7 @@ function Contact({ profile, contactForm, setContactForm, onSubmit, contactSubmit
   );
 }
 
-function Footer({ profile, onOpenCv }) {
+function Footer({ profile }) {
   return (
     <footer className="border-t border-line">
       <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-5 px-5 py-10 text-center sm:flex-row sm:px-8 sm:text-left">
@@ -645,20 +663,12 @@ function Footer({ profile, onOpenCv }) {
           </p>
         </div>
         <div className="flex flex-wrap items-center justify-center gap-3">
-          <button
-            type="button"
-            onClick={() => onOpenCv("tr")}
-            className="rounded-full border border-line bg-white px-4 py-2 text-sm font-medium text-ink hover:border-ink"
-          >
+          <a href={cvUrl(SITE_CV[0].file)} target="_blank" rel="noreferrer" className="rounded-full border border-line bg-white px-4 py-2 text-sm font-medium text-ink hover:border-ink">
             CV (TR)
-          </button>
-          <button
-            type="button"
-            onClick={() => onOpenCv("en")}
-            className="rounded-full border border-line bg-white px-4 py-2 text-sm font-medium text-ink hover:border-ink"
-          >
+          </a>
+          <a href={cvUrl(SITE_CV[1].file)} target="_blank" rel="noreferrer" className="rounded-full border border-line bg-white px-4 py-2 text-sm font-medium text-ink hover:border-ink">
             CV (EN)
-          </button>
+          </a>
           <SocialLinks profile={profile} />
         </div>
       </div>
@@ -672,16 +682,17 @@ export default function PublicSite({ profile, onOpenCv, notice, contactProps }) 
       {notice && (
         <div className="border-b border-amber-200 bg-amber-50 px-4 py-2 text-center text-sm text-amber-800">{notice}</div>
       )}
-      <Header name={profile.name} onOpenCv={onOpenCv} />
+      <Header name={profile.name} />
       <main className="mx-auto max-w-6xl px-5 sm:px-8">
-        <Hero profile={profile} onOpenCv={onOpenCv} />
+        <Hero profile={profile} />
         <About profile={profile} />
         <Skills />
         <Projects />
+        <CvSection />
         <Education />
         <Contact profile={profile} {...contactProps} />
       </main>
-      <Footer profile={profile} onOpenCv={onOpenCv} />
+      <Footer profile={profile} />
     </div>
   );
 }

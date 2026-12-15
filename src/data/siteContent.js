@@ -23,6 +23,23 @@ export const SITE_PROFILE = {
   linkedin: "https://www.linkedin.com/in/furkan-enes-kum-b58459260/",
 };
 
+export const SITE_CV = [
+  {
+    lang: "Türkçe",
+    label: "CV (Türkçe)",
+    file: "cv/Furkan-Enes-Kum-CV-Turkce.pdf",
+    summary:
+      "Yakın Doğu Üniversitesi İngilizce Yazılım Mühendisliği programında 3. sınıf öğrencisiyim. Python ve JavaScript ile programlama yapıyor, kişisel projelerimde FastAPI, React ve Electron kullanıyorum. Projelerde yalnızca kod yazmaya değil; veri modelini, API yapısını ve uygulamanın parçalarının nasıl birlikte çalıştığını anlamaya önem veriyorum. Öğrendiklerimi gerçek projelerde uygulamak için yazılım geliştirme alanında staj fırsatı arıyorum.",
+  },
+  {
+    lang: "English",
+    label: "CV (English)",
+    file: "cv/Furkan-Enes-Kum-CV-English.pdf",
+    summary:
+      "Third-year Software Engineering student at Near East University, studying in English. I program in Python and JavaScript and use FastAPI, React and Electron in my personal projects. In projects, I care not only about writing code but also about understanding the data model, the API structure and how the parts of an application work together. I am looking for a software development internship where I can apply what I have learned to real projects.",
+  },
+];
+
 export const SITE_EDUCATION = [
   {
     school: "Yakın Doğu Üniversitesi (Near East University)",
@@ -34,8 +51,8 @@ export const SITE_EDUCATION = [
 
 export const SITE_SKILLS = [
   { category: "Programlama Dilleri", icon: "code", items: ["Python", "JavaScript", "HTML & CSS"] },
-  { category: "Framework ve Kütüphaneler", icon: "layers", items: ["React.js", "FastAPI", "Electron.js"] },
-  { category: "Veritabanı ve Araçlar", icon: "tools", items: ["SQLite", "Firebase", "Git & GitHub"] },
+  { category: "Web, Masaüstü ve Backend", icon: "layers", items: ["FastAPI", "REST API", "React", "Electron", "Tailwind CSS"] },
+  { category: "Veritabanı ve Araçlar", icon: "tools", items: ["SQL & SQLite", "Firebase", "pytest", "Git & GitHub", "Render"] },
 ];
 
 export const SITE_PROJECTS = [
