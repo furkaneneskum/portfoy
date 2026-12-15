@@ -301,11 +301,11 @@ function Hero({ profile, t }) {
         </div>
 
         <img
-          src={resolveProfileImageUrl(profile.profileImageUrl)}
+          src={resolveProfileImageUrl(profile.heroImageUrl || profile.profileImageUrl)}
           alt={profile.name}
-          width="512"
-          height="640"
-          className="aspect-[4/5] w-48 border border-line object-cover object-[center_20%] md:w-full"
+          width="560"
+          height="700"
+          className="aspect-[4/5] w-48 border border-line object-cover object-center md:w-full"
         />
       </div>
     </section>

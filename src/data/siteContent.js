@@ -16,6 +16,7 @@ export const SITE_PROFILE = {
   location: "Lefkoşa, Kıbrıs",
   education: "Yakın Doğu Üniversitesi — Yazılım Mühendisliği (İngilizce) · Lisans, 2023–2028 · 3. sınıf",
   profileImageUrl: "/projects/profil.jpeg",
+  heroImageUrl: "/projects/profil-yakin.jpg",
   aboutImageUrl: "/projects/hakkimda.jpeg",
   email: "kumfurkanenes1@gmail.com",
   phone: "05428528282",
